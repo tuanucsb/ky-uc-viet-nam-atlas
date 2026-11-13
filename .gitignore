@@ -1,0 +1,22 @@
+# macOS & Editor metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Local agent & tool state
+.claude/
+.gstack/
+.vscode/
+.idea/
+
+# Runtime & caches
+__pycache__/
+*.py[cod]
+node_modules/
+npm-debug.log*
+.env
+.env.*
+
+# Documents kept out of the public repo
+*.pdf
