@@ -54,6 +54,43 @@ from seed_families_south import (  # noqa: E402
     EXPLICIT_SQUAD_GROUPS,
     FAMILY_MARTYRS_SOUTH,
 )
+from seed_media_maps_videos import (  # noqa: E402
+    EXTRA_LEARN_MORE_LINKS,
+    MAPS_CATALOG_SEED,
+    MEDIA_GALLERY_SEED,
+    MEDIA_VIDEOS_SEED,
+)
+from seed_quang_nam_da_nang import (  # noqa: E402
+    QUANG_DA_BATTLES_SEED,
+    QUANG_DA_CEMETERIES_SEED,
+    QUANG_DA_EXTRA_MARTYRS,
+    QUANG_DA_FAMILIES_SEED,
+    QUANG_DA_SQUAD_GROUPS,
+    QUANG_DA_UNITS_SEED,
+)
+from seed_recursive_expansion import (  # noqa: E402
+    RECURSIVE_BATTLES_SEED,
+    RECURSIVE_CEMETERIES_SEED,
+    RECURSIVE_EXTRA_MARTYRS,
+    RECURSIVE_FAMILIES_SEED,
+    RECURSIVE_GALLERY_SEED,
+    RECURSIVE_MAPS_SEED,
+    RECURSIVE_MARTYR_BACKFILLS,
+    RECURSIVE_SQUAD_GROUPS,
+    RECURSIVE_UNITS_SEED,
+    RECURSIVE_VIDEOS_SEED,
+)
+from seed_500_day_web_expansion import (  # noqa: E402
+    DAY500_BATTLES_SEED,
+    DAY500_CEMETERIES_SEED,
+    DAY500_EXTRA_MARTYRS,
+    DAY500_FAMILIES_SEED,
+    DAY500_GALLERY_SEED,
+    DAY500_MAPS_SEED,
+    DAY500_SQUAD_GROUPS,
+    DAY500_UNITS_SEED,
+    DAY500_VIDEOS_SEED,
+)
 
 
 def parse_year_from_date(date_str: str | None, fallback: int | None) -> int | None:
@@ -238,6 +275,21 @@ LETTER_METADATA: dict[str, dict] = {
 
 
 def build_letter(m: dict) -> dict | None:
+    if isinstance(m.get("letter"), dict) and m["letter"].get("text"):
+        pre = copy.deepcopy(m["letter"])
+        m["letterText"] = pre["text"].strip()
+        return {
+            "kind": pre.get("kind", "thu"),
+            "writtenDate": pre.get("writtenDate", ""),
+            "addressee": pre.get("addressee", ""),
+            "extent": pre.get("extent", "trich"),
+            "text": pre["text"].strip(),
+            "editorNote": pre.get("editorNote", ""),
+            "sourceName": pre.get("sourceName") or m.get("sourceName", ""),
+            "sourceUrl": normalize_source_url(pre.get("sourceUrl") or m.get("sourceUrl", "")),
+            "heldAt": pre.get("heldAt", ""),
+            "textVerified": bool(pre.get("textVerified", False)),
+        }
     raw = (m.get("letterText") or "").strip()
     if not raw:
         return None
@@ -272,19 +324,19 @@ def build_letter(m: dict) -> dict | None:
 def enrich_martyr(m: dict, battle_year: int, enrichment: dict | None = None) -> dict:
     out = copy.deepcopy(m)
     enr = enrichment or {}
-    dossier_enr = MARTYR_DOSSIER_ENRICHMENTS.get(out["id"], {})
+    dossier_enr = {
+        **MARTYR_DOSSIER_ENRICHMENTS.get(out["id"], {}),
+        **RECURSIVE_MARTYR_BACKFILLS.get(out["id"], {}),
+    }
+
+    out["unitRaw"] = out.get("unitRaw") or out.get("unit") or ""
+    out["unit"] = out.get("unit") or out["unitRaw"]
 
     cemetery_id = out.get("cemeteryId") or dossier_enr.get("cemeteryId") or enr.get("cemetery_id")
     out["cemeteryId"] = cemetery_id
 
     home_province = out.get("homeProvince") or enr.get("home_province") or "Không rõ"
     out["homeProvince"] = home_province
-
-    sac_year = parse_year_from_date(
-        out.get("sacrificeDate"),
-        out.get("sacrificeYear") or enr.get("sacrifice_year") or battle_year,
-    )
-    out["sacrificeYear"] = sac_year
 
     is_coll = bool(
         out.get("isCollective")
@@ -293,6 +345,22 @@ def enrich_martyr(m: dict, battle_year: int, enrichment: dict | None = None) -> 
         or str(out.get("id", "")).startswith("ls-k3-tam-dao")
     )
     out["isCollective"] = is_coll
+
+    if not is_coll and dossier_enr.get("birthYear"):
+        if out.get("birthYear") != dossier_enr["birthYear"]:
+            out["birthYear"] = int(dossier_enr["birthYear"])
+            out["ageAtSacrifice"] = None
+
+    if dossier_enr.get("sacrificeDate"):
+        if out.get("sacrificeDate") != dossier_enr["sacrificeDate"]:
+            out["sacrificeDate"] = dossier_enr["sacrificeDate"]
+            out["ageAtSacrifice"] = None
+
+    sac_year = parse_year_from_date(
+        out.get("sacrificeDate"),
+        out.get("sacrificeYear") or enr.get("sacrifice_year") or battle_year,
+    )
+    out["sacrificeYear"] = sac_year
 
     # Deep biographical dossier fields (Decision 2A: empty string / None when unknown)
     out["unitCode"] = (
@@ -308,6 +376,18 @@ def enrich_martyr(m: dict, battle_year: int, enrichment: dict | None = None) -> 
     out["partyYouthStatus"] = out.get("partyYouthStatus") or dossier_enr.get("partyYouthStatus") or ""
     out["sacrificeLocation"] = out.get("sacrificeLocation") or dossier_enr.get("sacrificeLocation") or ""
     out["commemorationNotes"] = out.get("commemorationNotes") or dossier_enr.get("commemorationNotes") or ""
+
+    if dossier_enr.get("secondarySourceUrl") and not out.get("secondarySourceUrl"):
+        out["secondarySourceUrl"] = dossier_enr["secondarySourceUrl"]
+        out["secondarySourceName"] = dossier_enr.get("secondarySourceName") or out.get("secondarySourceName") or ""
+
+    if dossier_enr.get("portraitUrl") and not out.get("portraitUrl"):
+        out["portraitUrl"] = dossier_enr["portraitUrl"]
+        out["portraitWidth"] = dossier_enr.get("portraitWidth")
+        out["portraitHeight"] = dossier_enr.get("portraitHeight")
+        out["imageKind"] = dossier_enr.get("imageKind") or out.get("imageKind")
+        out["portraitCaption"] = dossier_enr.get("portraitCaption") or ""
+        out["portraitCredit"] = dossier_enr.get("portraitCredit") or ""
 
     sec_url = (
         out.get("secondaryImageUrl")
@@ -421,6 +501,39 @@ def describe_family_pair(fam: dict, a_id: str, b_id: str) -> str:
         if pair == {"ls-nguyen-thi-tiep-quang-tri", "ls-pham-thi-tiet-quang-tri"}:
             return "Chị dâu – Em chồng cùng là Liệt sĩ (Gia đình Mẹ VNAH Trần Thị Mít)"
         return "Anh trai – Em gái ruột cùng là Liệt sĩ (con Mẹ VNAH Trần Thị Mít)"
+    if fid == "fam-dinh-chau-hai-the-he-me-vnah":
+        if pair == {"ls-dinh-chau-quang-da-1968", "ls-nguyen-thi-phan-dien-ban-1968"}:
+            return "Hai vợ chồng cùng là Liệt sĩ (Anh hùng Đinh Châu & Liệt sĩ – Mẹ VNAH Nguyễn Thị Phấn)"
+        if pair == {"ls-dinh-chau-quang-da-1968", "ls-dinh-luu-quang-da-1968"}:
+            return "Hai cha con ruột cùng hy sinh năm 1968 tại Mặt trận Quảng Đà (Đinh Châu & Đinh Lưu)"
+        if pair == {"ls-nguyen-thi-phan-dien-ban-1968", "ls-dinh-luu-quang-da-1968"}:
+            return "Hai mẹ con ruột cùng là Liệt sĩ (Mẹ VNAH – Liệt sĩ Nguyễn Thị Phấn & con trai Đinh Lưu)"
+    if fid == "fam-me-pham-thi-thin-hoa-vang":
+        return "Hai cha con ruột cùng là Liệt sĩ tại Hòa Vang – Đà Nẵng (Nguyễn Ngọc Quảng & Nguyễn Đảng)"
+    if fid == "fam-ba-liet-si-mai-duy-hung-binh-son":
+        if pair == {"ls-mai-duy-hung-binh-son-1966", "ls-vo-thi-sa-binh-son-1967"}:
+            return "Hai vợ chồng cùng là Liệt sĩ tại Bình Sơn – Quảng Ngãi (Mai Duy Hùng & Võ Thị Sa)"
+        if pair == {"ls-mai-duy-hung-binh-son-1966", "ls-mai-soan-binh-son-1966"}:
+            return "Hai anh em trai ruột cùng hy sinh năm 1966 (Mai Duy Hùng & Mai Soạn)"
+        return "Chị dâu – Em chồng cùng là Liệt sĩ (Gia đình 3 Liệt sĩ xã Bình Thanh, Bình Sơn)"
+    if fid == "fam-me-dang-thi-thu-hoai-an-binh-dinh":
+        return "Hai cha con ruột cùng là Liệt sĩ tại Hoài Ân – Bình Định (Võ Ngọc Đỉnh & Võ Ngọc Nam)"
+    if fid == "fam-me-nguyen-thi-chau-hung-nguyen-nghe-an":
+        return "Hai anh em trai ruột cùng hy sinh năm 1972 (con Mẹ VNAH Nguyễn Thị Cháu, Hưng Nguyên, Nghệ An)"
+    if fid == "fam-me-le-thi-so-hai-lang-quang-tri":
+        return "Hai cha con ruột cùng là Liệt sĩ tại Hải Lăng – Quảng Trị (Võ Toàn & Võ Dĩnh)"
+    if fid == "fam-me-doan-thi-nghiep-tien-giang":
+        if "ls-doan-thi-nghiep-tien-giang-1972" in pair:
+            return "Hai mẹ con ruột cùng là Liệt sĩ (Mẹ VNAH – Anh hùng Đoàn Thị Nghiệp & con trai nhà báo Liệt sĩ)"
+        return "Hai anh em trai ruột cùng là Nhà báo Liệt sĩ (Bùi Văn Thưởng & Bùi Văn Tấn)"
+    if fid == "fam-me-huynh-thi-tram-ben-tre":
+        return "Anh trai – Em gái ruột cùng là Liệt sĩ (con Mẹ VNAH Huỳnh Thị Trâm, Đồng Khởi Bến Tre)"
+    if fid == "fam-me-tran-thi-kien-huynh-xuan-nhi-dai-loc":
+        return "Hai vợ chồng cùng là Liệt sĩ (Anh hùng LLVTND Huỳnh Xuân Nhị & Liệt sĩ Hồ Thị Ngoạn — Gia đình Mẹ VNAH Trần Thị Kiền)"
+    if fid == "fam-me-nguyen-thi-duong-lam-thanh-nghe-an":
+        return "Hai anh em trai ruột cùng là Liệt sĩ (Phạm Đình Khải & Phạm Đình Chính — con Mẹ VNAH Nguyễn Thị Đương, Nghệ An)"
+    if fid == "fam-me-tran-thi-sang-long-an-dong-nai":
+        return "Hai anh em trai ruột cùng là Liệt sĩ (Phạm Văn Ghi & Phạm Văn Sĩ — con Mẹ VNAH Trần Thị Sang, Long An – Đồng Nai)"
     return f"Cùng gia đình có nhiều Liệt sĩ ({fam['family_name']})"
 
 
@@ -438,6 +551,9 @@ def main() -> None:
         EXTRA_MARTYRS_SOUTH_EXISTING,
         FAMILY_MARTYRS_NORTH_CENTRAL,
         FAMILY_MARTYRS_SOUTH,
+        QUANG_DA_EXTRA_MARTYRS,
+        RECURSIVE_EXTRA_MARTYRS,
+        DAY500_EXTRA_MARTYRS,
     ):
         for bid, mlist in source_dict.items():
             extra_by_battle.setdefault(bid, []).extend(mlist)
@@ -460,8 +576,14 @@ def main() -> None:
         b["martyrs"] = enriched_martyrs
         all_battles.append(b)
 
-    # Normalize 13 newly researched battles + merge any extra family martyrs attached to them
-    for new_b in CAMPAIGNS_NORTH_CENTRAL + CAMPAIGNS_SOUTH_HIGHLANDS:
+    # Normalize newly researched battles (including 6 Quảng Nam – Đà Nẵng campaigns) + merge extra martyrs
+    for new_b in (
+        CAMPAIGNS_NORTH_CENTRAL
+        + CAMPAIGNS_SOUTH_HIGHLANDS
+        + QUANG_DA_BATTLES_SEED
+        + RECURSIVE_BATTLES_SEED
+        + DAY500_BATTLES_SEED
+    ):
         b = copy.deepcopy(new_b)
         byear = int(b["year"])
         enriched_martyrs = [enrich_martyr(m, byear) for m in b.get("martyrs", [])]
@@ -476,12 +598,33 @@ def main() -> None:
     if unmatched_extra:
         raise KeyError(f"Extra martyrs attached to unknown battle IDs: {sorted(unmatched_extra)}")
 
+    # Attach curated multi-link "learnMoreLinks" onto battles
+    extra_battle_links = EXTRA_LEARN_MORE_LINKS.get("battles", {})
+    for b in all_battles:
+        links = list(b.get("learnMoreLinks") or [])
+        if b["id"] in extra_battle_links:
+            seen_u = {x["url"] for x in links}
+            for item in extra_battle_links[b["id"]]:
+                if item["url"] not in seen_u:
+                    links.append(copy.deepcopy(item))
+                    seen_u.add(item["url"])
+        for item in links:
+            item["url"] = normalize_source_url(item.get("url"))
+        b["learnMoreLinks"] = [x for x in links if x.get("url")]
+
     # Sort battles chronologically
     all_battles.sort(key=lambda x: (int(x["year"]), x["id"]))
     valid_battle_ids = {b["id"] for b in all_battles}
 
-    # Combine & enrich units (24 total) and cross-link battles & martyrs
-    all_units = baseline_units + copy.deepcopy(ADDITIONAL_UNITS_SEED) + copy.deepcopy(EXTRA_UNITS_SEED)
+    # Combine & enrich units (27 total) and cross-link battles & martyrs
+    all_units = (
+        baseline_units
+        + copy.deepcopy(ADDITIONAL_UNITS_SEED)
+        + copy.deepcopy(EXTRA_UNITS_SEED)
+        + copy.deepcopy(QUANG_DA_UNITS_SEED)
+        + copy.deepcopy(RECURSIVE_UNITS_SEED)
+        + copy.deepcopy(DAY500_UNITS_SEED)
+    )
     valid_unit_codes = {u["code"] for u in all_units}
     unit_by_code = {u["code"]: u for u in all_units}
 
@@ -503,12 +646,29 @@ def main() -> None:
         u["battles"] = linked
         u["martyrIds"] = unit_martyr_ids
 
+    # Combine cemeteries (19 total)
+    all_cemeteries = (
+        copy.deepcopy(CEMETERIES_SEED)
+        + copy.deepcopy(QUANG_DA_CEMETERIES_SEED)
+        + copy.deepcopy(RECURSIVE_CEMETERIES_SEED)
+        + copy.deepcopy(DAY500_CEMETERIES_SEED)
+    )
+    valid_cemetery_ids = {c["id"] for c in all_cemeteries}
+
     # Enrich & normalize multi-martyr families
-    families_list = copy.deepcopy(MARTYR_FAMILIES_SEED)
+    families_list = (
+        copy.deepcopy(MARTYR_FAMILIES_SEED)
+        + copy.deepcopy(QUANG_DA_FAMILIES_SEED)
+        + copy.deepcopy(RECURSIVE_FAMILIES_SEED)
+        + copy.deepcopy(DAY500_FAMILIES_SEED)
+    )
     valid_family_ids = {f["id"] for f in families_list}
+    extra_family_links = EXTRA_LEARN_MORE_LINKS.get("families", {})
     for f in families_list:
         normalize_source_urls(f)
         verify_local_asset(f.get("image_url"), f"family:{f['id']}")
+        if f.get("cemetery_id") and f["cemetery_id"] not in valid_cemetery_ids:
+            raise KeyError(f"Family {f['id']} references unknown cemetery_id: {f['cemetery_id']}")
         f_mids = [
             m["id"]
             for b in all_battles
@@ -517,15 +677,19 @@ def main() -> None:
         ]
         f["martyrIds"] = f_mids
         f["recorded_in_atlas"] = len(f_mids)
+        flinks = list(f.get("learnMoreLinks") or extra_family_links.get(f["id"], []))
+        for item in flinks:
+            item["url"] = normalize_source_url(item.get("url"))
+        f["learnMoreLinks"] = [x for x in flinks if x.get("url")]
 
     # Source links: drop dead hosts, upgrade hosts that serve https (2B, T21)
     for b in all_battles:
         normalize_source_urls(b)
-    for c in CEMETERIES_SEED:
+    for c in all_cemeteries:
         normalize_source_urls(c)
         verify_local_asset(c.get("image_url"), f"cemetery:{c['id']}")
 
-    # Check assets, unit codes, family IDs, and unique martyr IDs
+    # Check assets, unit codes, family IDs, cemetery IDs, and unique martyr IDs
     seen_martyr_ids: set[str] = set()
     martyrs_by_unit: dict[str, list[str]] = {}
     for b in all_battles:
@@ -539,8 +703,40 @@ def main() -> None:
                 martyrs_by_unit.setdefault(m["unitCode"], []).append(m["id"])
             if m.get("familyId") and m["familyId"] not in valid_family_ids:
                 raise KeyError(f"Martyr {m['id']} has unknown familyId: {m['familyId']}")
+            if m.get("cemeteryId") and m["cemeteryId"] not in valid_cemetery_ids:
+                raise KeyError(f"Martyr {m['id']} has unknown cemeteryId: {m['cemeteryId']}")
             verify_local_asset(m.get("portraitUrl"), f"martyr:{m['id']}:portrait")
             verify_local_asset(m.get("secondaryImageUrl"), f"martyr:{m['id']}:secondary")
+
+    # Validate & normalize multi-modal catalog (maps, documentary videos, gallery photos)
+    maps_list = copy.deepcopy(MAPS_CATALOG_SEED) + copy.deepcopy(RECURSIVE_MAPS_SEED) + copy.deepcopy(DAY500_MAPS_SEED)
+    for mp in maps_list:
+        normalize_source_urls(mp)
+        verify_local_asset(mp["file_url"], f"map:{mp['id']}")
+        if mp.get("battle_id") and mp["battle_id"] not in valid_battle_ids:
+            raise KeyError(f"Map {mp['id']} references unknown battle_id: {mp['battle_id']}")
+
+    videos_list = copy.deepcopy(MEDIA_VIDEOS_SEED) + copy.deepcopy(RECURSIVE_VIDEOS_SEED) + copy.deepcopy(DAY500_VIDEOS_SEED)
+    for vd in videos_list:
+        if vd.get("battle_id") and vd["battle_id"] not in valid_battle_ids:
+            raise KeyError(f"Video {vd['id']} references unknown battle_id: {vd['battle_id']}")
+        if vd.get("martyr_id") and vd["martyr_id"] not in seen_martyr_ids:
+            raise KeyError(f"Video {vd['id']} references unknown martyr_id: {vd['martyr_id']}")
+        if vd.get("family_id") and vd["family_id"] not in valid_family_ids:
+            raise KeyError(f"Video {vd['id']} references unknown family_id: {vd['family_id']}")
+        if vd.get("cemetery_id") and vd["cemetery_id"] not in valid_cemetery_ids:
+            raise KeyError(f"Video {vd['id']} references unknown cemetery_id: {vd['cemetery_id']}")
+
+    gallery_list = copy.deepcopy(MEDIA_GALLERY_SEED) + copy.deepcopy(RECURSIVE_GALLERY_SEED) + copy.deepcopy(DAY500_GALLERY_SEED)
+    for gl in gallery_list:
+        normalize_source_urls(gl)
+        verify_local_asset(gl["file_url"], f"gallery:{gl['id']}")
+        if gl.get("battle_id") and gl["battle_id"] not in valid_battle_ids:
+            raise KeyError(f"Gallery {gl['id']} references unknown battle_id: {gl['battle_id']}")
+        if gl.get("martyr_id") and gl["martyr_id"] not in seen_martyr_ids:
+            raise KeyError(f"Gallery {gl['id']} references unknown martyr_id: {gl['martyr_id']}")
+        if gl.get("cemetery_id") and gl["cemetery_id"] not in valid_cemetery_ids:
+            raise KeyError(f"Gallery {gl['id']} references unknown cemetery_id: {gl['cemetery_id']}")
 
     # Build martyr_links graph (canonical undirected pairs martyr_a_id < martyr_b_id)
     martyr_links_list: list[dict] = []
@@ -579,11 +775,11 @@ def main() -> None:
                 )
 
     # 2) Tight tactical squad / tank crew / ship / cell links
-    for grp in EXPLICIT_SQUAD_GROUPS:
+    for grp in EXPLICIT_SQUAD_GROUPS + QUANG_DA_SQUAD_GROUPS + RECURSIVE_SQUAD_GROUPS + DAY500_SQUAD_GROUPS:
         members = sorted(grp["members"])
         for mid in members:
             if mid not in seen_martyr_ids:
-                raise KeyError(f"EXPLICIT_SQUAD_GROUPS references unknown martyr ID: {mid}")
+                raise KeyError(f"SQUAD_GROUPS references unknown martyr ID: {mid}")
         for i in range(len(members)):
             for j in range(i + 1, len(members)):
                 pair = (members[i], members[j])
@@ -611,12 +807,15 @@ def main() -> None:
     combined_check_blob = json.dumps(
         {
             "periods": war_periods,
-            "cemeteries": CEMETERIES_SEED,
+            "cemeteries": all_cemeteries,
             "awards": AWARDS_SEED,
             "families": families_list,
             "battles": all_battles,
             "units": all_units,
             "martyr_links": martyr_links_list,
+            "maps_catalog": maps_list,
+            "media_videos": videos_list,
+            "media_gallery": gallery_list,
         },
         ensure_ascii=False,
     )
@@ -645,7 +844,7 @@ def main() -> None:
                 (p["id"], p["label"], p["shortLabel"], p["years"], p["color"], p["description"]),
             )
 
-        for c in CEMETERIES_SEED:
+        for c in all_cemeteries:
             conn.execute(
                 """INSERT INTO cemeteries (
                      id, name, short_name, province, district_commune, lat, lng,
@@ -688,8 +887,9 @@ def main() -> None:
                      id, family_name, matriarch_patriarch, honor_titles, hometown, province,
                      cemetery_id, total_martyrs, recorded_in_atlas, summary,
                      image_url, image_width, image_height, image_caption, image_credit,
-                     source_name, source_url, secondary_source_name, secondary_source_url
-                   ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
+                     source_name, source_url, secondary_source_name, secondary_source_url,
+                     learn_more_links_json
+                   ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
                 (
                     f["id"], f["family_name"], f["matriarch_patriarch"], f.get("honor_titles"),
                     f["hometown"], f["province"], f.get("cemetery_id"),
@@ -698,6 +898,7 @@ def main() -> None:
                     f.get("image_caption"), f.get("image_credit"),
                     f["source_name"], f["source_url"],
                     f.get("secondary_source_name"), f.get("secondary_source_url"),
+                    json.dumps(f.get("learnMoreLinks", []), ensure_ascii=False) if f.get("learnMoreLinks") else None,
                 ),
             )
 
@@ -709,8 +910,8 @@ def main() -> None:
                      location_name, modern_province, military_zone, lat, lng,
                      verification_level, summary, result, estimated_martyrs, archival_note,
                      combatants_json, source_name, source_url,
-                     secondary_source_name, secondary_source_url
-                   ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
+                     secondary_source_name, secondary_source_url, learn_more_links_json
+                   ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
                 (
                     b["id"], b["name"], b.get("altName"), b["periodId"], b["dateRange"],
                     int(b["year"]), b["locationName"], b["modernProvince"], b["militaryZone"],
@@ -720,6 +921,7 @@ def main() -> None:
                     b.get("sourceName") or b["martyrs"][0]["sourceName"],
                     b.get("sourceUrl") or b["martyrs"][0]["sourceUrl"],
                     b.get("secondarySourceName"), b.get("secondarySourceUrl"),
+                    json.dumps(b.get("learnMoreLinks", []), ensure_ascii=False) if b.get("learnMoreLinks") else None,
                 ),
             )
             for idx, ph in enumerate(b.get("phases", []), start=1):
@@ -745,7 +947,8 @@ def main() -> None:
                          portrait_caption, portrait_credit,
                          secondary_image_url, secondary_image_width, secondary_image_height,
                          secondary_image_caption, secondary_image_credit,
-                         source_name, source_url, secondary_source_name, secondary_source_url
+                         source_name, source_url, secondary_source_name, secondary_source_url,
+                         learn_more_links_json
                        ) VALUES (
                          ?, ?, ?, ?, ?,
                          ?, ?, ?, ?,
@@ -760,7 +963,8 @@ def main() -> None:
                          ?, ?,
                          ?, ?, ?,
                          ?, ?,
-                         ?, ?, ?, ?
+                         ?, ?, ?, ?,
+                         ?
                        )""",
                     (
                         m["id"], b["id"], m.get("cemeteryId"), m.get("familyId"), m.get("unitCode"),
@@ -785,6 +989,7 @@ def main() -> None:
                         m.get("secondaryImageCredit"),
                         m["sourceName"], m["sourceUrl"],
                         m.get("secondarySourceName"), m.get("secondarySourceUrl"),
+                        json.dumps(m.get("learnMoreLinks", []), ensure_ascii=False) if m.get("learnMoreLinks") else None,
                     ),
                 )
                 awards_text_parts = []
@@ -837,6 +1042,48 @@ def main() -> None:
                 ),
             )
 
+        for mp in maps_list:
+            conn.execute(
+                """INSERT INTO maps_catalog (
+                     id, title, subtitle, map_kind, region_tag, period_id, battle_id,
+                     file_url, width, height, summary, credit, license, source_name, source_url
+                   ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
+                (
+                    mp["id"], mp["title"], mp["subtitle"], mp["map_kind"], mp["region_tag"],
+                    mp.get("period_id"), mp.get("battle_id"), mp["file_url"],
+                    int(mp["width"]), int(mp["height"]), mp["summary"], mp["credit"],
+                    mp.get("license"), mp["source_name"], mp["source_url"],
+                ),
+            )
+
+        for vd in videos_list:
+            conn.execute(
+                """INSERT INTO media_videos (
+                     id, title, channel, duration, youtube_id, url, thumbnail_url,
+                     region_tag, battle_id, martyr_id, family_id, cemetery_id, summary
+                   ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
+                (
+                    vd["id"], vd["title"], vd["channel"], vd["duration"],
+                    vd["youtube_id"], vd["url"], vd["thumbnail_url"], vd["region_tag"],
+                    vd.get("battle_id"), vd.get("martyr_id"), vd.get("family_id"),
+                    vd.get("cemetery_id"), vd.get("summary"),
+                ),
+            )
+
+        for gl in gallery_list:
+            conn.execute(
+                """INSERT INTO media_gallery (
+                     id, title, caption, category, region_tag, battle_id, martyr_id, cemetery_id,
+                     file_url, width, height, credit, license, source_name, source_url
+                   ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
+                (
+                    gl["id"], gl["title"], gl["caption"], gl["category"], gl["region_tag"],
+                    gl.get("battle_id"), gl.get("martyr_id"), gl.get("cemetery_id"),
+                    gl["file_url"], int(gl["width"]), int(gl["height"]),
+                    gl["credit"], gl.get("license"), gl["source_name"], gl["source_url"],
+                ),
+            )
+
         fk_errors = conn.execute("PRAGMA foreign_key_check;").fetchall()
         if fk_errors:
             raise AssertionError(f"Foreign key violations: {[tuple(r) for r in fk_errors]}")
@@ -873,6 +1120,9 @@ def main() -> None:
             f"const AWARDS_CATALOG = {json.dumps(awards_js, ensure_ascii=False, indent=2)};\n\n"
             f"const MARTYR_FAMILIES_DATA = {json.dumps(families_list, ensure_ascii=False, indent=2)};\n\n"
             f"const MARTYR_LINKS_DATA = {json.dumps(martyr_links_list, ensure_ascii=False, indent=2)};\n\n"
+            f"const MAPS_CATALOG_DATA = {json.dumps(maps_list, ensure_ascii=False, indent=2)};\n\n"
+            f"const MEDIA_VIDEOS_DATA = {json.dumps(videos_list, ensure_ascii=False, indent=2)};\n\n"
+            f"const MEDIA_GALLERY_DATA = {json.dumps(gallery_list, ensure_ascii=False, indent=2)};\n\n"
             f"const BATTLES_DATA = {json.dumps(all_battles, ensure_ascii=False, indent=2)};\n\n"
             f"const UNIT_AUTHORITY_DICT = {json.dumps(all_units, ensure_ascii=False, indent=2)};\n\n"
             "if (typeof window !== 'undefined') {\n"
@@ -881,6 +1131,9 @@ def main() -> None:
             "  window.AWARDS_CATALOG = AWARDS_CATALOG;\n"
             "  window.MARTYR_FAMILIES_DATA = MARTYR_FAMILIES_DATA;\n"
             "  window.MARTYR_LINKS_DATA = MARTYR_LINKS_DATA;\n"
+            "  window.MAPS_CATALOG_DATA = MAPS_CATALOG_DATA;\n"
+            "  window.MEDIA_VIDEOS_DATA = MEDIA_VIDEOS_DATA;\n"
+            "  window.MEDIA_GALLERY_DATA = MEDIA_GALLERY_DATA;\n"
             "  window.BATTLES_DATA = BATTLES_DATA;\n"
             "  window.UNIT_AUTHORITY_DICT = UNIT_AUTHORITY_DICT;\n"
             "}\n"
@@ -891,6 +1144,9 @@ def main() -> None:
             "    AWARDS_CATALOG,\n"
             "    MARTYR_FAMILIES_DATA,\n"
             "    MARTYR_LINKS_DATA,\n"
+            "    MAPS_CATALOG_DATA,\n"
+            "    MEDIA_VIDEOS_DATA,\n"
+            "    MEDIA_GALLERY_DATA,\n"
             "    BATTLES_DATA,\n"
             "    UNIT_AUTHORITY_DICT,\n"
             "  };\n"
@@ -944,6 +1200,9 @@ def main() -> None:
             "cemeteries": cemeteries_js,
             "martyr_families": families_list,
             "martyr_links": martyr_links_list,
+            "maps_catalog": maps_list,
+            "media_videos": videos_list,
+            "media_gallery": gallery_list,
             "battles": all_battles,
             "units": all_units,
         }
@@ -974,13 +1233,17 @@ def main() -> None:
             "SELECT COUNT(*) FROM martyr_awards WHERE source_name IS NOT NULL AND source_name != ''"
         ).fetchone()[0]
         n_units = conn.execute("SELECT COUNT(*) FROM units").fetchone()[0]
+        n_maps = conn.execute("SELECT COUNT(*) FROM maps_catalog").fetchone()[0]
+        n_vids = conn.execute("SELECT COUNT(*) FROM media_videos").fetchone()[0]
+        n_gal = conn.execute("SELECT COUNT(*) FROM media_gallery").fetchone()[0]
         print(
             f"BUILD OK: {n_battles} battles | {n_martyrs} martyr records "
             f"({n_indiv} individuals + {n_coll} collectives) | "
             f"{n_fam} multi-martyr families ({n_fam_m} linked martyrs) | "
             f"{n_links} martyr-to-martyr links | {n_photos} with photos | "
             f"{n_letters} with letters/poems | {n_cem} cemeteries ({n_graves:,} graves) | "
-            f"{n_aw_cat} award categories ({n_aw_sourced} sourced citations) | {n_units} units | 0 Wikipedia"
+            f"{n_aw_cat} award categories ({n_aw_sourced} sourced citations) | {n_units} units | "
+            f"{n_maps} maps | {n_vids} documentary videos | {n_gal} gallery photos | 0 Wikipedia"
         )
     finally:
         conn.close()

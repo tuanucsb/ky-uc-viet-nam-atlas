@@ -1033,20 +1033,22 @@
           "portraitCredit": "Bảo tàng Phụ nữ Nam Bộ & Hội LHPN Việt Nam"
         },
         {
-          "id": "ls-ngo-van-ngot-sua-quan-my",
-          "name": "Ngô Văn Ngọt (Ba Đen)",
-          "birthYear": 1939,
+          "id": "ls-bui-van-rang-ut-nho-1968",
+          "name": "Bùi Văn Ráng (Út Nhỏ)",
+          "birthYear": null,
           "sacrificeDate": "31/01/1968",
-          "hometown": "Long An",
-          "rankRole": "Đội trưởng Đội 11 Biệt động Sài Gòn",
+          "hometown": "Sài Gòn – Gia Định (Nam Bộ)",
+          "rankRole": "Đội trưởng Đội 11 Biệt động Sài Gòn đánh Tòa Đại sứ Mỹ",
           "unitRaw": "Đội 11, Cụm Biệt động Sài Gòn – Gia Định (F100)",
-          "cemetery": "Bia tưởng niệm Biệt động Sài Gòn / NTLS TP.HCM",
+          "cemetery": "Bia tưởng niệm Đội 11 Biệt động Sài Gòn / NTLS TP.HCM",
           "level": "L4",
           "confidence": 1,
           "featured": true,
-          "sourceName": "Báo Quân đội Nhân dân — Hồ sơ Biệt động Sài Gòn – Gia Định Tết Mậu Thân 1968",
-          "sourceUrl": "https://www.qdnd.vn/tu-lieu-ho-so/ho-so/biet-dong-sai-gon-gia-dinh-trong-tong-tien-cong-va-noi-day-tet-mau-than-1968-763483",
-          "story": "Chỉ huy 17 chiến sĩ cảm tử Đội 11 Biệt động Sài Gòn dùng thuốc nổ mở tường đánh chiếm Tòa Đại sứ Mỹ tại đường Thống Nhất (nay là Lê Duẩn) rạng sáng Mùng 2 Tết Mậu Thân (31/01/1968), chiến đấu ngoan cường suốt 6 giờ liền làm chấn động dư luận toàn cầu."
+          "sourceName": "Trang tin Đảng bộ TP. Hồ Chí Minh — Đánh Tòa Đại sứ Mỹ Tết Mậu Thân 1968",
+          "sourceUrl": "https://www.hcmcpv.org.vn/tin-tuc/danh-toa-dai-su-my-1359691428",
+          "secondarySourceName": "Báo Dân Trí — Hơn 50 năm giải mật tên thật vị chỉ huy trận đánh Tòa Đại sứ Mỹ Mậu Thân 1968",
+          "secondarySourceUrl": "https://dantri.com.vn/doi-song/hon-50-nam-giai-mat-ten-that-vi-chi-huy-tran-danh-chan-dong-mau-than-1968-20260629135711364.htm",
+          "story": "Trực tiếp giữ cương vị Đội trưởng Đội 11 Biệt động Sài Gòn chỉ huy 17 chiến sĩ cảm tử dùng thuốc nổ mở tường đánh chiếm Tòa Đại sứ Mỹ tại đại lộ Thống Nhất (nay là đường Lê Duẩn) rạng sáng Mùng 2 Tết Mậu Thân (31/01/1968), chiến đấu ngoan cường suốt 6 giờ liền và anh dũng hy sinh ngay tại trận địa; tháng 01/2026 được Chính phủ chính thức cấp Bằng Tổ quốc ghi công với tên thật Bùi Văn Ráng."
         },
         {
           "id": "ls-to-hoai-thanh-dinh-doc-lap",

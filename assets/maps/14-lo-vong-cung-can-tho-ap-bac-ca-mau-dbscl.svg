@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="Tổng đồ Chiến trường Đồng bằng Sông Cửu Long: Khu 8 &amp; Khu 9 (1960–1975)">
+  <title>Tổng đồ Chiến trường Đồng bằng Sông Cửu Long: Khu 8 &amp; Khu 9 (1960–1975)</title>
+  <desc>Từ Ấp Bắc – Đồng Khởi đến Vành đai lửa Lộ Vòng Cung Cần Thơ và Đầm Dơi – Cái Nước – Cà Mau</desc>
+  <defs>
+    <linearGradient id="seaGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b192c"/>
+      <stop offset="100%" stop-color="#091322"/>
+    </linearGradient>
+    <linearGradient id="landGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17202b"/>
+      <stop offset="100%" stop-color="#111822"/>
+    </linearGradient>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f43f5e"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <pattern id="gridPat" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="600" rx="10" fill="url(#seaGrad)"/>
+  <rect x="0" y="0" width="960" height="600" rx="10" fill="url(#gridPat)"/>
+
+  
+  <path d="M 65,45 L 745,45 L 715,185 L 655,325 L 545,455 L 365,565 L 255,552 L 278,415 L 215,285 L 145,165 Z" fill="url(#landGrad)" stroke="#94a3b8" stroke-width="2"/>
+  <text x="735" y="385" font-size="14" font-style="italic" fill="#60a5fa" font-family="IBM Plex Serif, serif">Biển Đông (Côn Đảo)</text>
+  <text x="85" y="425" font-size="13.5" font-style="italic" fill="#60a5fa" font-family="IBM Plex Serif, serif">Vịnh Thái Lan</text>
+  <!-- Song Tien & Song Hau -->
+  <path d="M 325,52 Q 485,135 685,198" fill="none" stroke="#38bdf8" stroke-width="4" opacity="0.86"/>
+  <path d="M 245,75 Q 415,195 628,295" fill="none" stroke="#38bdf8" stroke-width="4.5" opacity="0.88"/>
+  <text x="495" y="132" font-size="11.5" fill="#7dd3fc" font-family="IBM Plex Sans, sans-serif">Sông Tiền</text>
+  <text x="385" y="198" font-size="11.5" fill="#7dd3fc" font-family="IBM Plex Sans, sans-serif">Sông Hậu</text>
+  <!-- Lo Vong Cung arc around Can Tho -->
+  <path d="M 428,238 Q 452,285 508,272" fill="none" stroke="#f43f5e" stroke-width="3.2" stroke-dasharray="5,3"/>
+  <!-- U Minh Forest -->
+  <ellipse cx="315" cy="405" rx="52" ry="62" fill="#10b981" fill-opacity="0.18" stroke="#10b981" stroke-dasharray="4,3"/>
+  
+  <g>
+    <circle cx="585" cy="152" r="8" fill="#f43f5e" fill-opacity="0.24"/>
+    <circle cx="585" cy="152" r="4.8" fill="#f43f5e" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="596" y="156" text-anchor="start" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Chiến thắng Ấp Bắc – Cai Lậy (02/01/1963)</text>
+    <text x="596" y="170" text-anchor="start" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Tiểu đoàn 261 &amp; 514 đánh bại chiến thuật &#x27;Trực thăng vận, Thiết xa vận&#x27;</text>
+  </g>
+  
+  <g>
+    <circle cx="638" cy="198" r="8" fill="#fbbf24" fill-opacity="0.24"/>
+    <circle cx="638" cy="198" r="4.8" fill="#fbbf24" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="649" y="202" text-anchor="start" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Đồng Khởi Bến Tre &amp; Rạch Gầm – Mỹ Tho</text>
+    <text x="649" y="216" text-anchor="start" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Đội quân tóc dài · Quê hương Anh hùng Lê Thị Hồng Gấm</text>
+  </g>
+  
+  <g>
+    <circle cx="475" cy="255" r="8" fill="#f43f5e" fill-opacity="0.24"/>
+    <circle cx="475" cy="255" r="4.8" fill="#f43f5e" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="464" y="259" text-anchor="end" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Vành đai lửa Lộ Vòng Cung – Cần Thơ</text>
+    <text x="464" y="273" text-anchor="end" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Tiểu đoàn Tây Đô bám trụ quyết chiến Xuân Mậu Thân 1968 – 1975</text>
+  </g>
+  
+  <g>
+    <circle cx="315" cy="395" r="8" fill="#10b981" fill-opacity="0.24"/>
+    <circle cx="315" cy="395" r="4.8" fill="#10b981" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="304" y="399" text-anchor="end" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Căn cứ Rừng U Minh Thượng – U Minh Hạ</text>
+    <text x="304" y="413" text-anchor="end" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Hậu cứ Khu 9 che chở bộ đội chủ lực miền Tây</text>
+  </g>
+  
+  <g>
+    <circle cx="348" cy="495" r="8" fill="#f43f5e" fill-opacity="0.24"/>
+    <circle cx="348" cy="495" r="4.8" fill="#f43f5e" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="359" y="499" text-anchor="start" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Đầm Dơi – Cái Nước – Chà Là &amp; Thị xã Cà Mau</text>
+    <text x="359" y="513" text-anchor="start" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Quê hương Anh hùng Liệt sĩ Hồ Thị Kỷ, Lý Văn Lâm, Nguyễn Việt Khái</text>
+  </g>
+  
+  <g>
+    <circle cx="312" cy="556" r="8" fill="#38bdf8" fill-opacity="0.24"/>
+    <circle cx="312" cy="556" r="4.8" fill="#38bdf8" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="323" y="560" text-anchor="start" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Bến Vàm Lũng – Rạch Gốc (Đoàn 962 Tàu Không Số)</text>
+    <text x="323" y="574" text-anchor="start" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Điểm cuối Đường Hồ Chí Minh trên biển tại mũi Cà Mau</text>
+  </g>
+
+
+  <!-- Top Cartographic Title Cartouche -->
+  <rect x="18" y="16" width="630" height="66" rx="8" fill="#0f172a" fill-opacity="0.92" stroke="#475569" stroke-width="1"/>
+  <text x="32" y="37" font-size="11.5" font-weight="600" fill="#fbbf24" font-family="IBM Plex Mono, monospace">BẢN ĐỒ CHIẾN DỊCH SỐ 14 · MIỀN TÂY NAM BỘ (KHU 8 – KHU 9)</text>
+  <text x="32" y="57" font-size="18" font-weight="700" fill="#f8fafc" font-family="IBM Plex Serif, Georgia, serif">Tổng đồ Chiến trường Đồng bằng Sông Cửu Long: Khu 8 &amp; Khu 9 (1960–1975)</text>
+  <text x="32" y="74" font-size="12" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Từ Ấp Bắc – Đồng Khởi đến Vành đai lửa Lộ Vòng Cung Cần Thơ và Đầm Dơi – Cái Nước – Cà Mau</text>
+
+  <!-- Compass Rose & Scale -->
+  <g transform="translate(904, 54)">
+    <circle cx="0" cy="0" r="24" fill="#0f172a" fill-opacity="0.88" stroke="#475569" stroke-width="1"/>
+    <path d="M0 -18 L5 0 L0 -4 L-5 0 Z" fill="#fbbf24"/>
+    <path d="M0 18 L4 0 L0 4 L-4 0 Z" fill="#64748b"/>
+    <text x="0" y="-27" text-anchor="middle" font-size="11" font-weight="700" fill="#f8fafc" font-family="IBM Plex Mono, monospace">BẮC</text>
+  </g>
+
+  <!-- Legend Box -->
+  <rect x="638" y="474" width="304" height="108" rx="8" fill="#0f172a" fill-opacity="0.92" stroke="#475569" stroke-width="1"/>
+  <text x="652" y="492" font-size="11.5" font-weight="700" fill="#fbbf24" font-family="IBM Plex Mono, monospace">CHÚ GIẢI BẢN ĐỒ · 1960 – 30/04/1975</text>
+  <rect x="652" y="498" width="14" height="10" rx="2" fill="#f43f5e" /><text x="674" y="507" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Chiến dịch &amp; Vành đai lửa trọng điểm (Ấp Bắc, Lộ Vòng Cung, Đầm Dơi)</text>
+    <rect x="652" y="518" width="14" height="10" rx="2" fill="#10b981" /><text x="674" y="527" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Căn cứ kháng chiến Rừng U Minh Thượng – U Minh Hạ</text>
+    <rect x="652" y="538" width="14" height="10" rx="2" fill="#38bdf8" /><text x="674" y="547" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Sông Tiền, Sông Hậu &amp; Bến Tàu Không Số Vàm Lũng</text>
+    <rect x="652" y="558" width="14" height="10" rx="2" fill="#fbbf24" /><text x="674" y="567" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Không gian Đồng Khởi Bến Tre – Mỹ Tho</text>
+
+  <rect x="1" y="1" width="958" height="598" rx="10" fill="none" stroke="#475569" stroke-width="1.5"/>
+</svg>

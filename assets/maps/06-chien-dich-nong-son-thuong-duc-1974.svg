@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="Chiến dịch Nông Sơn – Trung Phước &amp; Thượng Đức – Đồi 1062 (Hè – Thu 1974)">
+  <title>Chiến dịch Nông Sơn – Trung Phước &amp; Thượng Đức – Đồi 1062 (Hè – Thu 1974)</title>
+  <desc>Sư đoàn 2, Sư đoàn 304 &amp; Sư đoàn 324 đập tan &#x27;Cánh cửa thép&#x27; bảo vệ Đà Nẵng và đánh bại chủ lực Sư đoàn Dù</desc>
+  <defs>
+    <linearGradient id="seaGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b192c"/>
+      <stop offset="100%" stop-color="#091322"/>
+    </linearGradient>
+    <linearGradient id="landGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17202b"/>
+      <stop offset="100%" stop-color="#111822"/>
+    </linearGradient>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f43f5e"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <pattern id="gridPat" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="600" rx="10" fill="url(#seaGrad)"/>
+  <rect x="0" y="0" width="960" height="600" rx="10" fill="url(#gridPat)"/>
+
+  
+  <path d="M 0,90 L 960,90 L 960,600 L 0,600 Z" fill="url(#landGrad)"/>
+  <!-- Vu Gia, Con & Thu Bon rivers -->
+  <path d="M 85,245 Q 285,258 465,245 Q 695,232 925,222" fill="none" stroke="#38bdf8" stroke-width="4.5" opacity="0.85"/>
+  <path d="M 340,115 Q 395,185 435,246" fill="none" stroke="#38bdf8" stroke-width="3" opacity="0.8"/>
+  <path d="M 195,455 Q 435,418 755,395" fill="none" stroke="#38bdf8" stroke-width="3.6" opacity="0.8"/>
+  <text x="615" y="224" font-size="12" fill="#7dd3fc" font-family="IBM Plex Sans, sans-serif">Sông Vu Gia → Ái Nghĩa (Đại Lộc) → Đà Nẵng (40 km)</text>
+  <text x="355" y="152" font-size="11.5" fill="#7dd3fc" font-family="IBM Plex Sans, sans-serif">Sông Côn</text>
+
+  <!-- Thuong Duc Steel Door -->
+  <ellipse cx="428" cy="252" rx="64" ry="36" fill="#f43f5e" fill-opacity="0.26" stroke="#f43f5e" stroke-width="2"/>
+  <text x="428" y="248" text-anchor="middle" font-size="13.5" font-weight="700" fill="#fef08a" font-family="IBM Plex Serif, serif">CHI KHU THƯỢNG ĐỨC</text>
+  <text x="428" y="264" text-anchor="middle" font-size="11" fill="#fecdd3" font-family="IBM Plex Sans, sans-serif">'Cánh cửa thép' Tây Nam Đà Nẵng</text>
+
+  <!-- Hill 1062 Airborne clash -->
+  <ellipse cx="622" cy="188" rx="56" ry="28" fill="#f59e0b" fill-opacity="0.22" stroke="#f59e0b" stroke-width="1.8"/>
+  <text x="622" y="185" text-anchor="middle" font-size="12.5" font-weight="700" fill="#fef08a" font-family="IBM Plex Sans, sans-serif">CAO ĐIỂM 1062 – ĐỒI BÀN CỜ</text>
+  <text x="622" y="200" text-anchor="middle" font-size="10.5" fill="#fde68a" font-family="IBM Plex Sans, sans-serif">Bẻ gãy Sư đoàn Dù phản kích (08–11/1974)</text>
+
+  <!-- Division 304 & 324 & Division 2 arrows -->
+  <path d="M 245,175 Q 318,205 365,235" fill="none" stroke="#f43f5e" stroke-width="3.2" marker-end="url(#arrowRed)"/>
+  <path d="M 255,332 Q 332,302 375,276" fill="none" stroke="#f43f5e" stroke-width="3.2" marker-end="url(#arrowRed)"/>
+  <path d="M 795,210 Q 725,198 682,192" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-dasharray="5,3" marker-end="url(#arrowBlue)"/>
+  <path d="M 235,432 Q 315,425 382,422" fill="none" stroke="#f43f5e" stroke-width="3" marker-end="url(#arrowRed)"/>
+
+  
+  <g>
+    <circle cx="242" cy="168" r="8" fill="#f43f5e" fill-opacity="0.24"/>
+    <circle cx="242" cy="168" r="4.8" fill="#f43f5e" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="253" y="172" text-anchor="start" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Trung đoàn 66 – Sư đoàn 304 (Quân đoàn 2)</text>
+    <text x="253" y="186" text-anchor="start" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Bao vây đánh lấn, làm chủ Thượng Đức 07/08/1974</text>
+  </g>
+  
+  <g>
+    <circle cx="555" cy="305" r="8" fill="#f59e0b" fill-opacity="0.24"/>
+    <circle cx="555" cy="305" r="4.8" fill="#f59e0b" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="566" y="309" text-anchor="start" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Sư đoàn 324 &amp; Trung đoàn 24 (F304)</text>
+    <text x="566" y="323" text-anchor="start" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Chốt chặn quyết tử giữ vững Đồi 1062 · &gt;900 Liệt sĩ hy sinh</text>
+  </g>
+  
+  <g>
+    <circle cx="398" cy="422" r="8" fill="#10b981" fill-opacity="0.24"/>
+    <circle cx="398" cy="422" r="4.8" fill="#10b981" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="409" y="426" text-anchor="start" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Nông Sơn – Trung Phước (Sư đoàn 2 Khu 5)</text>
+    <text x="409" y="440" text-anchor="start" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Xóa sổ Tiểu đoàn 78 BĐQ chiều 18/07/1974</text>
+  </g>
+  
+  <g>
+    <circle cx="412" cy="315" r="8" fill="#fbbf24" fill-opacity="0.24"/>
+    <circle cx="412" cy="315" r="4.8" fill="#fbbf24" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="423" y="319" text-anchor="start" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Xã Đại Lãnh – Chùa Hà Tân (Đền thờ Thượng Đức)</text>
+    <text x="423" y="333" text-anchor="start" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Anh hùng Liệt sĩ Trương Đình Nam hy sinh 10/03/1974</text>
+  </g>
+
+
+  <!-- Top Cartographic Title Cartouche -->
+  <rect x="18" y="16" width="630" height="66" rx="8" fill="#0f172a" fill-opacity="0.92" stroke="#475569" stroke-width="1"/>
+  <text x="32" y="37" font-size="11.5" font-weight="600" fill="#fbbf24" font-family="IBM Plex Mono, monospace">BẢN ĐỒ CHIẾN DỊCH SỐ 06 · ĐẠI LỘC – NÔNG SƠN (07–11/1974)</text>
+  <text x="32" y="57" font-size="18" font-weight="700" fill="#f8fafc" font-family="IBM Plex Serif, Georgia, serif">Chiến dịch Nông Sơn – Trung Phước &amp; Thượng Đức – Đồi 1062 (Hè – Thu 1974)</text>
+  <text x="32" y="74" font-size="12" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Sư đoàn 2, Sư đoàn 304 &amp; Sư đoàn 324 đập tan &#x27;Cánh cửa thép&#x27; bảo vệ Đà Nẵng và đánh bại chủ lực Sư đoàn Dù</text>
+
+  <!-- Compass Rose & Scale -->
+  <g transform="translate(904, 54)">
+    <circle cx="0" cy="0" r="24" fill="#0f172a" fill-opacity="0.88" stroke="#475569" stroke-width="1"/>
+    <path d="M0 -18 L5 0 L0 -4 L-5 0 Z" fill="#fbbf24"/>
+    <path d="M0 18 L4 0 L0 4 L-4 0 Z" fill="#64748b"/>
+    <text x="0" y="-27" text-anchor="middle" font-size="11" font-weight="700" fill="#f8fafc" font-family="IBM Plex Mono, monospace">BẮC</text>
+  </g>
+
+  <!-- Legend Box -->
+  <rect x="638" y="474" width="304" height="88" rx="8" fill="#0f172a" fill-opacity="0.92" stroke="#475569" stroke-width="1"/>
+  <text x="652" y="492" font-size="11.5" font-weight="700" fill="#fbbf24" font-family="IBM Plex Mono, monospace">CHÚ GIẢI BẢN ĐỒ · TRỤC SÔNG VU GIA – THU BỒN</text>
+  <rect x="652" y="498" width="14" height="10" rx="2" fill="#f43f5e" /><text x="674" y="507" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Mũi tiến công của Sư đoàn 304 (E66) &amp; Sư đoàn 2</text>
+    <rect x="652" y="518" width="14" height="10" rx="2" fill="#f59e0b" /><text x="674" y="527" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Trận địa giữ chốt Cao điểm 1062 (F304 &amp; F324)</text>
+    <rect x="652" y="538" width="14" height="10" rx="2" fill="#38bdf8" /><text x="674" y="547" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Hướng phản kích tái chiếm bị bẻ gãy của Sư đoàn Dù VNCH</text>
+
+  <rect x="1" y="1" width="958" height="598" rx="10" fill="none" stroke="#475569" stroke-width="1.5"/>
+</svg>

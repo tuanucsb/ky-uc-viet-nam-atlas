@@ -109,8 +109,89 @@ class AtlasRequestHandler(SimpleHTTPRequestHandler):
                             "SELECT COUNT(*) FROM martyr_awards WHERE source_name IS NOT NULL AND source_name != ''"
                         ).fetchone()[0],
                         "units": conn.execute("SELECT COUNT(*) FROM units").fetchone()[0],
+                        "maps": conn.execute("SELECT COUNT(*) FROM maps_catalog").fetchone()[0],
+                        "videos": conn.execute("SELECT COUNT(*) FROM media_videos").fetchone()[0],
+                        "gallery_photos": conn.execute(
+                            "SELECT COUNT(*) FROM media_gallery"
+                        ).fetchone()[0],
+                        "quang_nam_da_nang_martyrs": conn.execute(
+                            """SELECT COUNT(*) FROM martyrs m
+                               JOIN battles b ON b.id = m.battle_id
+                               WHERE m.home_province IN ('Quảng Nam', 'Đà Nẵng')
+                                  OR b.modern_province LIKE '%Quảng Nam%'
+                                  OR b.modern_province LIKE '%Đà Nẵng%'"""
+                        ).fetchone()[0],
                     }
                     return self._send_json(stats)
+
+                if path == "/api/maps":
+                    clauses = []
+                    args_mp: list[object] = []
+                    if params.get("region"):
+                        clauses.append("region_tag = ?")
+                        args_mp.append(params["region"][0])
+                    if params.get("battle_id"):
+                        clauses.append("battle_id = ?")
+                        args_mp.append(params["battle_id"][0])
+                    if params.get("kind"):
+                        clauses.append("map_kind = ?")
+                        args_mp.append(params["kind"][0])
+                    where_sql = (" WHERE " + " AND ".join(clauses)) if clauses else ""
+                    rows = conn.execute(
+                        f"SELECT * FROM maps_catalog{where_sql} ORDER BY CASE WHEN region_tag='quang-nam-da-nang' THEN 0 ELSE 1 END, id ASC",
+                        args_mp,
+                    ).fetchall()
+                    return self._send_json([dict(r) for r in rows])
+
+                if path == "/api/videos":
+                    clauses = []
+                    args_vd: list[object] = []
+                    if params.get("region"):
+                        clauses.append("region_tag = ?")
+                        args_vd.append(params["region"][0])
+                    if params.get("battle_id"):
+                        clauses.append("battle_id = ?")
+                        args_vd.append(params["battle_id"][0])
+                    if params.get("martyr_id"):
+                        clauses.append("martyr_id = ?")
+                        args_vd.append(params["martyr_id"][0])
+                    if params.get("family_id"):
+                        clauses.append("family_id = ?")
+                        args_vd.append(params["family_id"][0])
+                    if params.get("cemetery_id"):
+                        clauses.append("cemetery_id = ?")
+                        args_vd.append(params["cemetery_id"][0])
+                    where_sql = (" WHERE " + " AND ".join(clauses)) if clauses else ""
+                    rows = conn.execute(
+                        f"SELECT * FROM media_videos{where_sql} ORDER BY CASE WHEN region_tag='quang-nam-da-nang' THEN 0 ELSE 1 END, id ASC",
+                        args_vd,
+                    ).fetchall()
+                    return self._send_json([dict(r) for r in rows])
+
+                if path == "/api/gallery":
+                    clauses = []
+                    args_gl: list[object] = []
+                    if params.get("region"):
+                        clauses.append("region_tag = ?")
+                        args_gl.append(params["region"][0])
+                    if params.get("battle_id"):
+                        clauses.append("battle_id = ?")
+                        args_gl.append(params["battle_id"][0])
+                    if params.get("martyr_id"):
+                        clauses.append("martyr_id = ?")
+                        args_gl.append(params["martyr_id"][0])
+                    if params.get("cemetery_id"):
+                        clauses.append("cemetery_id = ?")
+                        args_gl.append(params["cemetery_id"][0])
+                    if params.get("category"):
+                        clauses.append("category = ?")
+                        args_gl.append(params["category"][0])
+                    where_sql = (" WHERE " + " AND ".join(clauses)) if clauses else ""
+                    rows = conn.execute(
+                        f"SELECT * FROM media_gallery{where_sql} ORDER BY CASE WHEN region_tag='quang-nam-da-nang' THEN 0 ELSE 1 END, id ASC",
+                        args_gl,
+                    ).fetchall()
+                    return self._send_json([dict(r) for r in rows])
 
                 if path == "/api/cemeteries":
                     rows = conn.execute(
@@ -382,6 +463,18 @@ class AtlasRequestHandler(SimpleHTTPRequestHandler):
                         "martyr_links": [
                             dict(r)
                             for r in conn.execute("SELECT * FROM martyr_links ORDER BY id").fetchall()
+                        ],
+                        "maps_catalog": [
+                            dict(r)
+                            for r in conn.execute("SELECT * FROM maps_catalog ORDER BY id").fetchall()
+                        ],
+                        "media_videos": [
+                            dict(r)
+                            for r in conn.execute("SELECT * FROM media_videos ORDER BY id").fetchall()
+                        ],
+                        "media_gallery": [
+                            dict(r)
+                            for r in conn.execute("SELECT * FROM media_gallery ORDER BY id").fetchall()
                         ],
                     }
                     return self._send_json(payload)

@@ -1,18 +1,22 @@
 {
   "name": "ky-uc-viet-nam-battle-map",
-  "version": "1.0.0",
-  "description": "Bản Đồ Số Các Trận Đánh & Tra Cứu Liệt Sĩ Chiến Tranh Việt Nam (1954–1975) - Nền tảng Ký Ức Việt Nam",
+  "version": "2.0.0",
+  "description": "Ký Ức Việt Nam Atlas v2 (Systema Intelligentiae × Hành Trình Trở Về) — Bản Đồ Số Các Trận Đánh & Tra Cứu Liệt Sĩ (1954–1975)",
   "scripts": {
     "start": "python3 server.py 8090",
     "dev": "python3 server.py 8090",
-    "build:db": "python3 scripts/build_database.py"
+    "build:db": "python3 scripts/build_database.py",
+    "test": "node --test tests/router_and_state.test.mjs",
+    "test:db": "python3 scripts/audit_atlas_quality.py",
+    "test:browser": "bash scripts/verify_v2_browser.sh"
   },
   "keywords": [
     "vietnam-war",
     "ky-uc-viet-nam",
     "liet-si",
     "historical-map",
-    "knowledge-graph"
+    "knowledge-graph",
+    "hanh-trinh-tro-ve"
   ],
   "license": "MIT"
 }

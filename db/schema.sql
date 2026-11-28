@@ -7,6 +7,9 @@
 
 PRAGMA foreign_keys = ON;
 
+DROP TABLE IF EXISTS media_gallery;
+DROP TABLE IF EXISTS media_videos;
+DROP TABLE IF EXISTS maps_catalog;
 DROP TABLE IF EXISTS martyr_links;
 DROP TABLE IF EXISTS martyr_awards;
 DROP TABLE IF EXISTS unit_battles;
@@ -85,7 +88,8 @@ CREATE TABLE battles (
   source_name TEXT NOT NULL,
   source_url TEXT NOT NULL,
   secondary_source_name TEXT,
-  secondary_source_url TEXT
+  secondary_source_url TEXT,
+  learn_more_links_json TEXT
 );
 
 CREATE TABLE battle_phases (
@@ -123,7 +127,8 @@ CREATE TABLE martyr_families (
   source_name TEXT NOT NULL,
   source_url TEXT NOT NULL,
   secondary_source_name TEXT,
-  secondary_source_url TEXT
+  secondary_source_url TEXT,
+  learn_more_links_json TEXT
 );
 
 CREATE TABLE martyrs (
@@ -176,7 +181,8 @@ CREATE TABLE martyrs (
   source_name TEXT NOT NULL,
   source_url TEXT NOT NULL,
   secondary_source_name TEXT,
-  secondary_source_url TEXT
+  secondary_source_url TEXT,
+  learn_more_links_json TEXT
 );
 
 CREATE TABLE martyr_awards (
@@ -208,6 +214,65 @@ CREATE TABLE unit_battles (
   battle_id TEXT NOT NULL REFERENCES battles(id) ON DELETE CASCADE,
   PRIMARY KEY (unit_code, battle_id)
 );
+
+CREATE TABLE maps_catalog (
+  id TEXT PRIMARY KEY,
+  title TEXT NOT NULL,
+  subtitle TEXT NOT NULL,
+  map_kind TEXT NOT NULL CHECK (map_kind IN ('tactical_svg', 'topographic_archive', 'administrative')),
+  region_tag TEXT NOT NULL,
+  period_id TEXT REFERENCES periods(id),
+  battle_id TEXT REFERENCES battles(id) ON DELETE SET NULL,
+  file_url TEXT NOT NULL,
+  width INTEGER NOT NULL,
+  height INTEGER NOT NULL,
+  summary TEXT NOT NULL,
+  credit TEXT NOT NULL,
+  license TEXT,
+  source_name TEXT NOT NULL,
+  source_url TEXT NOT NULL
+);
+
+CREATE TABLE media_videos (
+  id TEXT PRIMARY KEY,
+  title TEXT NOT NULL,
+  channel TEXT NOT NULL,
+  duration TEXT NOT NULL,
+  youtube_id TEXT NOT NULL,
+  url TEXT NOT NULL,
+  thumbnail_url TEXT NOT NULL,
+  region_tag TEXT NOT NULL,
+  battle_id TEXT REFERENCES battles(id) ON DELETE SET NULL,
+  martyr_id TEXT REFERENCES martyrs(id) ON DELETE SET NULL,
+  family_id TEXT REFERENCES martyr_families(id) ON DELETE SET NULL,
+  cemetery_id TEXT REFERENCES cemeteries(id) ON DELETE SET NULL,
+  summary TEXT
+);
+
+CREATE TABLE media_gallery (
+  id TEXT PRIMARY KEY,
+  title TEXT NOT NULL,
+  caption TEXT NOT NULL,
+  category TEXT NOT NULL CHECK (category IN ('battlefield', 'memorial', 'portrait', 'relic', 'landscape')),
+  region_tag TEXT NOT NULL,
+  battle_id TEXT REFERENCES battles(id) ON DELETE SET NULL,
+  martyr_id TEXT REFERENCES martyrs(id) ON DELETE SET NULL,
+  cemetery_id TEXT REFERENCES cemeteries(id) ON DELETE SET NULL,
+  file_url TEXT NOT NULL,
+  width INTEGER NOT NULL,
+  height INTEGER NOT NULL,
+  credit TEXT NOT NULL,
+  license TEXT,
+  source_name TEXT NOT NULL,
+  source_url TEXT NOT NULL
+);
+
+CREATE INDEX idx_maps_region ON maps_catalog(region_tag);
+CREATE INDEX idx_maps_battle ON maps_catalog(battle_id);
+CREATE INDEX idx_videos_region ON media_videos(region_tag);
+CREATE INDEX idx_videos_battle ON media_videos(battle_id);
+CREATE INDEX idx_gallery_region ON media_gallery(region_tag);
+CREATE INDEX idx_gallery_battle ON media_gallery(battle_id);
 
 CREATE INDEX idx_battles_period ON battles(period_id, year);
 CREATE INDEX idx_martyrs_battle ON martyrs(battle_id);

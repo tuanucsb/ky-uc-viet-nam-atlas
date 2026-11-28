@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="Sơ đồ Cấu trúc &amp; Mạng lưới Địa đạo Kỳ Anh (32 km — Tam Kỳ, Quảng Nam)">
+  <title>Sơ đồ Cấu trúc &amp; Mạng lưới Địa đạo Kỳ Anh (32 km — Tam Kỳ, Quảng Nam)</title>
+  <desc>&#x27;Lũy thép trong lòng đất cát&#x27; giữa vùng đông Quảng Nam (1965–1975) — Di tích Lịch sử Quốc gia</desc>
+  <defs>
+    <linearGradient id="seaGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b192c"/>
+      <stop offset="100%" stop-color="#091322"/>
+    </linearGradient>
+    <linearGradient id="landGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17202b"/>
+      <stop offset="100%" stop-color="#111822"/>
+    </linearGradient>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f43f5e"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <pattern id="gridPat" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="600" rx="10" fill="url(#seaGrad)"/>
+  <rect x="0" y="0" width="960" height="600" rx="10" fill="url(#gridPat)"/>
+
+  
+  <rect x="24" y="96" width="912" height="362" rx="10" fill="#141d29" stroke="#334155"/>
+  <!-- Ground level line (Cross section top half + network bottom half) -->
+  <path d="M 40,215 Q 260,208 490,216 T 920,212" fill="none" stroke="#10b981" stroke-width="3"/>
+  <rect x="40" y="215" width="880" height="230" fill="#1e1b18" fill-opacity="0.88"/>
+  <text x="54" y="198" font-size="12.5" font-weight="700" fill="#86efac" font-family="IBM Plex Sans, sans-serif">MẶT ĐẤT: ĐÌNH LÀNG THẠCH TÂN · LÙM TRE · GIẾNG NƯỚC · NỀN NHÀ DÂN XÃ KỲ ANH (TAM THĂNG, TAM KỲ)</text>
+
+  <!-- Underground tunnel chambers -->
+  <path d="M 115,215 L 115,295 L 285,295 L 315,345 L 520,345 L 555,290 L 765,290 L 825,215" fill="none" stroke="#f59e0b" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 115,215 L 115,295 L 285,295 L 315,345 L 520,345 L 555,290 L 765,290 L 825,215" fill="none" stroke="#1e293b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Water trap / airtight choke point & command bunker -->
+  <rect x="180" y="272" width="88" height="44" rx="6" fill="#0f172a" stroke="#fbbf24" stroke-width="1.8"/>
+  <text x="224" y="292" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fef08a" font-family="IBM Plex Sans, sans-serif">Hầm Chỉ huy</text>
+  <text x="224" y="307" text-anchor="middle" font-size="10.5" fill="#cbd5e1" font-family="IBM Plex Sans, sans-serif">Đình Thạch Tân</text>
+
+  <rect x="368" y="322" width="118" height="46" rx="6" fill="#0f172a" stroke="#f43f5e" stroke-width="1.8"/>
+  <text x="427" y="342" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fda4af" font-family="IBM Plex Sans, sans-serif">Hầm Quân y &amp; Cứu thương</text>
+  <text x="427" y="357" text-anchor="middle" font-size="10.5" fill="#cbd5e1" font-family="IBM Plex Sans, sans-serif">Sâu 1,8–2,5m dưới tầng đá ong</text>
+
+  <rect x="615" y="268" width="118" height="44" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-width="1.8"/>
+  <text x="674" y="288" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7dd3fc" font-family="IBM Plex Sans, sans-serif">Nút Eo thắt &amp; Hầm lương</text>
+  <text x="674" y="303" text-anchor="middle" font-size="10.5" fill="#cbd5e1" font-family="IBM Plex Sans, sans-serif">Chống lựu đạn &amp; khí độc</text>
+
+  <!-- Ventilation bamboo shafts -->
+  <line x1="330" y1="215" x2="330" y2="338" stroke="#86efac" stroke-width="2.2" stroke-dasharray="3,2"/>
+  <line x1="590" y1="215" x2="590" y2="288" stroke="#86efac" stroke-width="2.2" stroke-dasharray="3,2"/>
+  <text x="342" y="252" font-size="11" fill="#86efac" font-family="IBM Plex Sans, sans-serif">Ống thông hơi ngụy trang bụi tre</text>
+  <text x="65" y="422" font-size="13" font-weight="600" fill="#f8fafc" font-family="IBM Plex Sans, sans-serif">Tổng chiều dài ~32 km ô bàn cờ nối Thạch Tân – Vĩnh Bình – Xuân Quý – Bãi Sậy Sông Đầm · Xã Tam Thăng: 1.252 Liệt sĩ &amp; 237 Bà Mẹ VNAH</text>
+
+
+  <!-- Top Cartographic Title Cartouche -->
+  <rect x="18" y="16" width="630" height="66" rx="8" fill="#0f172a" fill-opacity="0.92" stroke="#475569" stroke-width="1"/>
+  <text x="32" y="37" font-size="11.5" font-weight="600" fill="#fbbf24" font-family="IBM Plex Mono, monospace">BẢN ĐỒ ĐỊA ĐẠO SỐ 04 · KỲ ANH – TAM THĂNG – TAM KỲ</text>
+  <text x="32" y="57" font-size="18" font-weight="700" fill="#f8fafc" font-family="IBM Plex Serif, Georgia, serif">Sơ đồ Cấu trúc &amp; Mạng lưới Địa đạo Kỳ Anh (32 km — Tam Kỳ, Quảng Nam)</text>
+  <text x="32" y="74" font-size="12" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">&#x27;Lũy thép trong lòng đất cát&#x27; giữa vùng đông Quảng Nam (1965–1975) — Di tích Lịch sử Quốc gia</text>
+
+  <!-- Compass Rose & Scale -->
+  <g transform="translate(904, 54)">
+    <circle cx="0" cy="0" r="24" fill="#0f172a" fill-opacity="0.88" stroke="#475569" stroke-width="1"/>
+    <path d="M0 -18 L5 0 L0 -4 L-5 0 Z" fill="#fbbf24"/>
+    <path d="M0 18 L4 0 L0 4 L-4 0 Z" fill="#64748b"/>
+    <text x="0" y="-27" text-anchor="middle" font-size="11" font-weight="700" fill="#f8fafc" font-family="IBM Plex Mono, monospace">BẮC</text>
+  </g>
+
+  <!-- Legend Box -->
+  <rect x="638" y="474" width="304" height="88" rx="8" fill="#0f172a" fill-opacity="0.92" stroke="#475569" stroke-width="1"/>
+  <text x="652" y="492" font-size="11.5" font-weight="700" fill="#fbbf24" font-family="IBM Plex Mono, monospace">CHÚ GIẢI BẢN ĐỒ · DÀI ~32 KM · RỘNG 0,5–0,8M</text>
+  <rect x="652" y="498" width="14" height="10" rx="2" fill="#f59e0b" /><text x="674" y="507" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Trục địa đạo đào xuyên tầng cát pha sét &amp; đá ong</text>
+    <rect x="652" y="518" width="14" height="10" rx="2" fill="#f43f5e" /><text x="674" y="527" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Hầm quân y, hầm bí mật (nơi Huỳnh Cựu &amp; 11 Liệt sĩ hy sinh)</text>
+    <rect x="652" y="538" width="14" height="10" rx="2" fill="#86efac" /><text x="674" y="547" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Cửa hầm giếng nước, nền đình &amp; ống thông hơi lùm tre</text>
+
+  <rect x="1" y="1" width="958" height="598" rx="10" fill="none" stroke="#475569" stroke-width="1.5"/>
+</svg>

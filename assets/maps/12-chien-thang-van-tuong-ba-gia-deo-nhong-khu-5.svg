@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="Lược đồ Chiến trường Trung Trung Bộ: Ba Gia – Vạn Tường – Đèo Nhông (1959–1972)">
+  <title>Lược đồ Chiến trường Trung Trung Bộ: Ba Gia – Vạn Tường – Đèo Nhông (1959–1972)</title>
+  <desc>Cái nôi Trung đoàn 1 Ba Gia (Sư đoàn 2) và Sư đoàn 3 Sao Vàng anh hùng Quân khu 5</desc>
+  <defs>
+    <linearGradient id="seaGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b192c"/>
+      <stop offset="100%" stop-color="#091322"/>
+    </linearGradient>
+    <linearGradient id="landGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17202b"/>
+      <stop offset="100%" stop-color="#111822"/>
+    </linearGradient>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f43f5e"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <pattern id="gridPat" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="600" rx="10" fill="url(#seaGrad)"/>
+  <rect x="0" y="0" width="960" height="600" rx="10" fill="url(#gridPat)"/>
+
+  
+  <path d="M 0,0 L 595,0 L 645,145 L 685,315 L 725,485 L 745,600 L 0,600 Z" fill="url(#landGrad)" stroke="#94a3b8" stroke-width="2"/>
+  <ellipse cx="745" cy="112" rx="18" ry="8" fill="#1e293b" stroke="#94a3b8" stroke-width="1.3"/>
+  <text x="770" y="116" font-size="11.5" fill="#93c5fd" font-family="IBM Plex Sans, sans-serif">Đảo Lý Sơn</text>
+  <!-- Tra Khuc & Ve rivers -->
+  <path d="M 165,205 Q 395,202 652,212" fill="none" stroke="#38bdf8" stroke-width="3" opacity="0.85"/>
+  <path d="M 215,285 Q 435,282 672,292" fill="none" stroke="#38bdf8" stroke-width="2.2" opacity="0.78"/>
+  <!-- QL1A -->
+  <path d="M 575,45 L 628,165 L 655,285 L 692,435 L 718,565" fill="none" stroke="#fbbf24" stroke-width="2.2" stroke-dasharray="6,4"/>
+  <!-- Attack arrows -->
+  <path d="M 415,175 Q 485,182 542,192" fill="none" stroke="#f43f5e" stroke-width="3" marker-end="url(#arrowRed)"/>
+  <path d="M 555,135 Q 595,138 625,142" fill="none" stroke="#f43f5e" stroke-width="3" marker-end="url(#arrowRed)"/>
+  <path d="M 565,455 Q 635,458 682,462" fill="none" stroke="#f59e0b" stroke-width="3" marker-end="url(#arrowGold)"/>
+  
+  <g>
+    <circle cx="632" cy="142" r="8" fill="#f43f5e" fill-opacity="0.24"/>
+    <circle cx="632" cy="142" r="4.8" fill="#f43f5e" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="643" y="146" text-anchor="start" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Chiến thắng Vạn Tường (18–19/08/1965)</text>
+    <text x="643" y="160" text-anchor="start" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Trung đoàn 1 (F2) bẻ gãy cuộc hành quân Ánh Sáng Sao của TQLC Mỹ</text>
+  </g>
+  
+  <g>
+    <circle cx="548" cy="195" r="8" fill="#f43f5e" fill-opacity="0.24"/>
+    <circle cx="548" cy="195" r="4.8" fill="#f43f5e" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="537" y="199" text-anchor="end" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Chiến thắng Ba Gia – Sơn Tịnh (28–31/05/1965)</text>
+    <text x="537" y="213" text-anchor="end" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Tiêu diệt Chiến đoàn Bộ binh VNCH đầu tiên tại Khu 5</text>
+  </g>
+  
+  <g>
+    <circle cx="315" cy="138" r="8" fill="#10b981" fill-opacity="0.24"/>
+    <circle cx="315" cy="138" r="4.8" fill="#10b981" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="326" y="142" text-anchor="start" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Trà Bồng – Tây Quảng Ngãi</text>
+    <text x="326" y="156" text-anchor="start" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Khởi nghĩa Trà Bồng (28/08/1959) &amp; Đơn vị vũ trang 339</text>
+  </g>
+  
+  <g>
+    <circle cx="595" cy="338" r="8" fill="#fbbf24" fill-opacity="0.24"/>
+    <circle cx="595" cy="338" r="4.8" fill="#fbbf24" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="584" y="342" text-anchor="end" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Đức Phổ – Bệnh xá Đặng Thùy Trâm</text>
+    <text x="584" y="356" text-anchor="end" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Bác sĩ – Anh hùng Liệt sĩ Đặng Thùy Trâm hy sinh 22/06/1970</text>
+  </g>
+  
+  <g>
+    <circle cx="690" cy="462" r="8" fill="#f59e0b" fill-opacity="0.24"/>
+    <circle cx="690" cy="462" r="4.8" fill="#f59e0b" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="679" y="466" text-anchor="end" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Đèo Nhông – Dương Liễu (Phù Mỹ, Bình Định)</text>
+    <text x="679" y="480" text-anchor="end" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Tiền thân Sư đoàn 3 Sao Vàng đại thắng tháng 02/1965</text>
+  </g>
+
+
+  <!-- Top Cartographic Title Cartouche -->
+  <rect x="18" y="16" width="630" height="66" rx="8" fill="#0f172a" fill-opacity="0.92" stroke="#475569" stroke-width="1"/>
+  <text x="32" y="37" font-size="11.5" font-weight="600" fill="#fbbf24" font-family="IBM Plex Mono, monospace">BẢN ĐỒ CHIẾN DỊCH SỐ 12 · QUẢNG NGÃI – BÌNH ĐỊNH (KHU 5)</text>
+  <text x="32" y="57" font-size="18" font-weight="700" fill="#f8fafc" font-family="IBM Plex Serif, Georgia, serif">Lược đồ Chiến trường Trung Trung Bộ: Ba Gia – Vạn Tường – Đèo Nhông (1959–1972)</text>
+  <text x="32" y="74" font-size="12" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Cái nôi Trung đoàn 1 Ba Gia (Sư đoàn 2) và Sư đoàn 3 Sao Vàng anh hùng Quân khu 5</text>
+
+  <!-- Compass Rose & Scale -->
+  <g transform="translate(904, 54)">
+    <circle cx="0" cy="0" r="24" fill="#0f172a" fill-opacity="0.88" stroke="#475569" stroke-width="1"/>
+    <path d="M0 -18 L5 0 L0 -4 L-5 0 Z" fill="#fbbf24"/>
+    <path d="M0 18 L4 0 L0 4 L-4 0 Z" fill="#64748b"/>
+    <text x="0" y="-27" text-anchor="middle" font-size="11" font-weight="700" fill="#f8fafc" font-family="IBM Plex Mono, monospace">BẮC</text>
+  </g>
+
+  <!-- Legend Box -->
+  <rect x="638" y="474" width="304" height="108" rx="8" fill="#0f172a" fill-opacity="0.92" stroke="#475569" stroke-width="1"/>
+  <text x="652" y="492" font-size="11.5" font-weight="700" fill="#fbbf24" font-family="IBM Plex Mono, monospace">CHÚ GIẢI BẢN ĐỒ · 1959 – 1972</text>
+  <rect x="652" y="498" width="14" height="10" rx="2" fill="#f43f5e" /><text x="674" y="507" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Chiến thắng Vạn Tường &amp; Ba Gia (Mùa hè 1965)</text>
+    <rect x="652" y="518" width="14" height="10" rx="2" fill="#f59e0b" /><text x="674" y="527" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Trận vận động phục kích Đèo Nhông – Dương Liễu</text>
+    <rect x="652" y="538" width="14" height="10" rx="2" fill="#fbbf24" /><text x="674" y="547" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Khu bệnh xá Đức Phổ &amp; Trục Quốc lộ 1A</text>
+    <rect x="652" y="558" width="14" height="10" rx="2" fill="#10b981" /><text x="674" y="567" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Căn cứ miền núi Trà Bồng – Ba Tơ</text>
+
+  <rect x="1" y="1" width="958" height="598" rx="10" fill="none" stroke="#475569" stroke-width="1.5"/>
+</svg>

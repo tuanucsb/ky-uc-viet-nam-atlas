@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="Chiến dịch Tiên Phước – Tam Kỳ &amp; Hợp điểm Giải phóng Đà Nẵng (10–29/03/1975)">
+  <title>Chiến dịch Tiên Phước – Tam Kỳ &amp; Hợp điểm Giải phóng Đà Nẵng (10–29/03/1975)</title>
+  <desc>Quân đoàn 2 &amp; Quân khu 5 hợp vây 4 hướng làm tan rã 10 vạn quân địch, giải phóng Đà Nẵng trong 32 giờ</desc>
+  <defs>
+    <linearGradient id="seaGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b192c"/>
+      <stop offset="100%" stop-color="#091322"/>
+    </linearGradient>
+    <linearGradient id="landGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17202b"/>
+      <stop offset="100%" stop-color="#111822"/>
+    </linearGradient>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f43f5e"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <pattern id="gridPat" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="600" rx="10" fill="url(#seaGrad)"/>
+  <rect x="0" y="0" width="960" height="600" rx="10" fill="url(#gridPat)"/>
+
+  
+  <path d="M 0,0 L 495,0 L 535,62 L 568,125 L 622,112 L 642,145 L 605,172 L 655,310 L 732,465 L 785,600 L 0,600 Z" fill="url(#landGrad)" stroke="#94a3b8" stroke-width="2"/>
+  <ellipse cx="590" cy="168" rx="48" ry="30" fill="#f43f5e" fill-opacity="0.25" stroke="#f43f5e" stroke-width="2"/>
+  <text x="648" y="162" font-size="14" font-weight="700" fill="#fef08a" font-family="IBM Plex Serif, serif">GIẢI PHÓNG ĐÀ NẴNG</text>
+  <text x="648" y="178" font-size="11.5" fill="#fecdd3" font-family="IBM Plex Sans, sans-serif">15h00 ngày 29/03/1975 (32 giờ thần tốc)</text>
+
+  <!-- 5 Converging Columns into Da Nang + Tien Phuoc -> Tam Ky -->
+  <path d="M 488,52 Q 528,96 565,142" fill="none" stroke="#f43f5e" stroke-width="3.4" marker-end="url(#arrowRed)"/>
+  <path d="M 335,148 Q 445,155 542,166" fill="none" stroke="#f43f5e" stroke-width="3.4" marker-end="url(#arrowRed)"/>
+  <path d="M 355,245 Q 465,218 552,185" fill="none" stroke="#f43f5e" stroke-width="3.4" marker-end="url(#arrowRed)"/>
+  <path d="M 652,335 Q 622,258 595,202" fill="none" stroke="#f43f5e" stroke-width="3.4" marker-end="url(#arrowRed)"/>
+  <path d="M 485,438 Q 595,432 688,418" fill="none" stroke="#f59e0b" stroke-width="3" marker-end="url(#arrowGold)"/>
+  <path d="M 696,405 Q 672,368 656,342" fill="none" stroke="#f59e0b" stroke-width="2.8" stroke-dasharray="6,3" marker-end="url(#arrowGold)"/>
+
+  
+  <g>
+    <circle cx="482" cy="52" r="8" fill="#f43f5e" fill-opacity="0.24"/>
+    <circle cx="482" cy="52" r="4.8" fill="#f43f5e" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="471" y="56" text-anchor="end" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Cánh Bắc (Sư đoàn 325 – Quân đoàn 2)</text>
+    <text x="471" y="70" text-anchor="end" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Vượt Đèo Hải Vân đánh chiếm Liên Chiểu – Sơn Trà</text>
+  </g>
+  
+  <g>
+    <circle cx="332" cy="145" r="8" fill="#f43f5e" fill-opacity="0.24"/>
+    <circle cx="332" cy="145" r="4.8" fill="#f43f5e" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="321" y="149" text-anchor="end" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Cánh Tây Bắc (Trung đoàn 9 – F304)</text>
+    <text x="321" y="163" text-anchor="end" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Đột kích Sở chỉ huy Quân đoàn 1 VNCH &amp; Sân bay Đà Nẵng</text>
+  </g>
+  
+  <g>
+    <circle cx="352" cy="248" r="8" fill="#f43f5e" fill-opacity="0.24"/>
+    <circle cx="352" cy="248" r="4.8" fill="#f43f5e" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="341" y="252" text-anchor="end" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Cánh Tây Nam (F304 chủ lực từ Thượng Đức)</text>
+    <text x="341" y="266" text-anchor="end" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Tiến dọc Ái Nghĩa – Hòa Cầm – Ngã ba Huế</text>
+  </g>
+  
+  <g>
+    <circle cx="662" cy="332" r="8" fill="#f43f5e" fill-opacity="0.24"/>
+    <circle cx="662" cy="332" r="4.8" fill="#f43f5e" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="673" y="336" text-anchor="start" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Cánh Nam – Đông Nam (Sư đoàn 2 Khu 5 &amp; R20)</text>
+    <text x="673" y="350" text-anchor="start" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Giải phóng Vĩnh Điện – Non Nước – Bán đảo Sơn Trà</text>
+  </g>
+  
+  <g>
+    <circle cx="482" cy="442" r="8" fill="#f59e0b" fill-opacity="0.24"/>
+    <circle cx="482" cy="442" r="4.8" fill="#f59e0b" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="471" y="446" text-anchor="end" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Tiên Phước – Phước Lâm – Suối Đá</text>
+    <text x="471" y="460" text-anchor="end" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Sư đoàn 2 nổ súng mở màn 04h30 ngày 10/03/1975</text>
+  </g>
+  
+  <g>
+    <circle cx="705" cy="416" r="8" fill="#10b981" fill-opacity="0.24"/>
+    <circle cx="705" cy="416" r="4.8" fill="#10b981" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="716" y="420" text-anchor="start" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Giải phóng Thị xã Tam Kỳ (24/03/1975)</text>
+    <text x="716" y="434" text-anchor="start" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Đập vỡ tuyến phòng thủ Nam Quảng Nam, thần tốc ra Đà Nẵng</text>
+  </g>
+
+
+  <!-- Top Cartographic Title Cartouche -->
+  <rect x="18" y="16" width="630" height="66" rx="8" fill="#0f172a" fill-opacity="0.92" stroke="#475569" stroke-width="1"/>
+  <text x="32" y="37" font-size="11.5" font-weight="600" fill="#fbbf24" font-family="IBM Plex Mono, monospace">BẢN ĐỒ ĐẠI THẮNG MÙA XUÂN SỐ 07 · QUẢNG NAM – ĐÀ NẴNG 1975</text>
+  <text x="32" y="57" font-size="18" font-weight="700" fill="#f8fafc" font-family="IBM Plex Serif, Georgia, serif">Chiến dịch Tiên Phước – Tam Kỳ &amp; Hợp điểm Giải phóng Đà Nẵng (10–29/03/1975)</text>
+  <text x="32" y="74" font-size="12" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Quân đoàn 2 &amp; Quân khu 5 hợp vây 4 hướng làm tan rã 10 vạn quân địch, giải phóng Đà Nẵng trong 32 giờ</text>
+
+  <!-- Compass Rose & Scale -->
+  <g transform="translate(904, 54)">
+    <circle cx="0" cy="0" r="24" fill="#0f172a" fill-opacity="0.88" stroke="#475569" stroke-width="1"/>
+    <path d="M0 -18 L5 0 L0 -4 L-5 0 Z" fill="#fbbf24"/>
+    <path d="M0 18 L4 0 L0 4 L-4 0 Z" fill="#64748b"/>
+    <text x="0" y="-27" text-anchor="middle" font-size="11" font-weight="700" fill="#f8fafc" font-family="IBM Plex Mono, monospace">BẮC</text>
+  </g>
+
+  <!-- Legend Box -->
+  <rect x="638" y="474" width="304" height="88" rx="8" fill="#0f172a" fill-opacity="0.92" stroke="#475569" stroke-width="1"/>
+  <text x="652" y="492" font-size="11.5" font-weight="700" fill="#fbbf24" font-family="IBM Plex Mono, monospace">CHÚ GIẢI BẢN ĐỒ · 10/03 – 29/03/1975</text>
+  <rect x="652" y="498" width="14" height="10" rx="2" fill="#f43f5e" /><text x="674" y="507" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Bốn cánh quân hợp điểm giải phóng Đà Nẵng (28–29/03/1975)</text>
+    <rect x="652" y="518" width="14" height="10" rx="2" fill="#f59e0b" /><text x="674" y="527" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Đòn mở màn Tiên Phước – Tam Kỳ (10–24/03/1975)</text>
+    <rect x="652" y="538" width="14" height="10" rx="2" fill="#10b981" /><text x="674" y="547" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Bàn đạp tiến công thần tốc dọc Quốc lộ 1A</text>
+
+  <rect x="1" y="1" width="958" height="598" rx="10" fill="none" stroke="#475569" stroke-width="1.5"/>
+</svg>

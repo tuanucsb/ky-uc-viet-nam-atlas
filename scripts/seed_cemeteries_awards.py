@@ -678,13 +678,20 @@ BASELINE_MARTYR_ENRICHMENTS = {
             ("huan-chuong-ho-chi-minh-doc-lap", "Huân chương Hồ Chí Minh (Truy tặng lãnh đạo Hội LHPN Giải phóng)", None, 1),
         ],
     },
-    "ls-ngo-van-ngot-sua-quan-my": {
+    "ls-bui-van-rang-ut-nho-1968": {
         "cemetery_id": "ntls-tphcm-lac-canh",
-        "home_province": "Long An",
+        "home_province": "TP. Hồ Chí Minh",
         "sacrifice_year": 1968,
         "awards": [
-            ("anh-hung-llvtnd", "Tập thể Anh hùng LLVTND Đội 5 Biệt động Sài Gòn đánh Tòa Đại sứ Mỹ", None, 1),
-            ("huan-chuong-chien-cong", "Huân chương Chiến công Giải phóng", 1968, 1),
+            {
+                "awardId": "huan-chuong-chien-cong",
+                "citationLabel": "Bằng Tổ quốc ghi công & Ghi công Tập thể Anh hùng Đội 11 Biệt động Sài Gòn",
+                "awardedYear": 2026,
+                "isPosthumous": True,
+                "sourceName": "Báo Dân Trí — Giải mật tên thật vị chỉ huy trận đánh Tòa Đại sứ Mỹ Mậu Thân 1968",
+                "sourceUrl": "https://dantri.com.vn/doi-song/hon-50-nam-giai-mat-ten-that-vi-chi-huy-tran-danh-chan-dong-mau-than-1968-20260629135711364.htm",
+                "awardVerified": True,
+            }
         ],
     },
     "ls-to-hoai-thanh-dinh-doc-lap": {

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="Hành lang Tây &amp; Trung du Quảng Nam: Khâm Đức (1968) – Hiệp Đức &amp; Cấm Dơi (1972)">
+  <title>Hành lang Tây &amp; Trung du Quảng Nam: Khâm Đức (1968) – Hiệp Đức &amp; Cấm Dơi (1972)</title>
+  <desc>Sư đoàn 2 &amp; Sư đoàn 711 Quân khu 5 đập vỡ lá chắn phía Tây, mở thông hành lang chiến lược Bắc – Nam</desc>
+  <defs>
+    <linearGradient id="seaGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b192c"/>
+      <stop offset="100%" stop-color="#091322"/>
+    </linearGradient>
+    <linearGradient id="landGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17202b"/>
+      <stop offset="100%" stop-color="#111822"/>
+    </linearGradient>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f43f5e"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <pattern id="gridPat" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="600" rx="10" fill="url(#seaGrad)"/>
+  <rect x="0" y="0" width="960" height="600" rx="10" fill="url(#gridPat)"/>
+
+  
+  <rect x="20" y="96" width="920" height="365" rx="10" fill="url(#landGrad)" stroke="#475569"/>
+  <line x1="478" y1="96" x2="478" y2="461" stroke="#475569" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="44" y="124" font-size="14" font-weight="700" fill="#fbbf24" font-family="IBM Plex Serif, serif">A. CHIẾN DỊCH KHÂM ĐỨC – NGOK TAVAK (10–12/05/1968)</text>
+  <text x="502" y="124" font-size="14" font-weight="700" fill="#fbbf24" font-family="IBM Plex Serif, serif">B. CHIẾN DỊCH HIỆP ĐỨC – CẤM DƠI – QUẾ SƠN (08/1972)</text>
+
+  <!-- Left panel: Kham Duc -->
+  <rect x="205" y="255" width="110" height="22" rx="4" fill="#1e293b" stroke="#38bdf8" stroke-width="1.8"/>
+  <text x="260" y="246" text-anchor="middle" font-size="12" font-weight="700" fill="#7dd3fc" font-family="IBM Plex Sans, sans-serif">Cụm cứ điểm &amp; Sân bay Khâm Đức</text>
+  <path d="M 105,190 Q 165,220 202,252" fill="none" stroke="#f43f5e" stroke-width="3" marker-end="url(#arrowRed)"/>
+  <path d="M 115,355 Q 175,320 215,282" fill="none" stroke="#f43f5e" stroke-width="3" marker-end="url(#arrowRed)"/>
+  <path d="M 380,365 Q 320,320 288,282" fill="none" stroke="#f59e0b" stroke-width="2.6" marker-end="url(#arrowGold)"/>
+  
+  <g>
+    <circle cx="128" cy="392" r="8" fill="#f43f5e" fill-opacity="0.24"/>
+    <circle cx="128" cy="392" r="4.8" fill="#f43f5e" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="139" y="396" text-anchor="start" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Cứ điểm Ngok Tavak</text>
+    <text x="139" y="410" text-anchor="start" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Trung đoàn 1 (F2) diệt gọn 10/05/1968</text>
+  </g>
+  
+  <g>
+    <circle cx="285" cy="178" r="8" fill="#10b981" fill-opacity="0.24"/>
+    <circle cx="285" cy="178" r="4.8" fill="#10b981" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="296" y="182" text-anchor="start" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Đỉnh Núi Hoắc (Phòng không 12,7mm)</text>
+    <text x="296" y="196" text-anchor="start" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Khống chế đường không vận Mỹ suốt 42 ngày</text>
+  </g>
+  
+  <g>
+    <circle cx="365" cy="388" r="8" fill="#f59e0b" fill-opacity="0.24"/>
+    <circle cx="365" cy="388" r="4.8" fill="#f59e0b" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="354" y="392" text-anchor="end" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Khu chiến nghi binh Núi Ngang</text>
+    <text x="354" y="406" text-anchor="end" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Kéo căng Sư đoàn Americal Mỹ tại Tiên Phước</text>
+  </g>
+
+  <!-- Right panel: Cam Doi - Que Son -->
+  <ellipse cx="725" cy="272" rx="58" ry="34" fill="#f43f5e" fill-opacity="0.22" stroke="#f43f5e" stroke-width="1.8"/>
+  <text x="725" y="269" text-anchor="middle" font-size="12.5" font-weight="700" fill="#fef08a" font-family="IBM Plex Serif, serif">CĂN CỨ CẤM DƠI</text>
+  <text x="725" y="285" text-anchor="middle" font-size="11" fill="#fecdd3" font-family="IBM Plex Sans, sans-serif">&amp; Quận lỵ Quế Sơn</text>
+  <path d="M 548,220 Q 618,242 664,262" fill="none" stroke="#f43f5e" stroke-width="3" marker-end="url(#arrowRed)"/>
+  <path d="M 565,355 Q 635,325 675,296" fill="none" stroke="#f43f5e" stroke-width="3" marker-end="url(#arrowRed)"/>
+  <path d="M 855,210 Q 805,238 778,258" fill="none" stroke="#f43f5e" stroke-width="2.6" marker-end="url(#arrowRed)"/>
+  
+  <g>
+    <circle cx="545" cy="212" r="8" fill="#f59e0b" fill-opacity="0.24"/>
+    <circle cx="545" cy="212" r="4.8" fill="#f59e0b" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="556" y="216" text-anchor="start" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Pháo 130mm &amp; ĐKB từ Hiệp Đức</text>
+    <text x="556" y="230" text-anchor="start" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Chế áp Cấm Dơi sáng 18/08/1972</text>
+  </g>
+  
+  <g>
+    <circle cx="562" cy="368" r="8" fill="#f43f5e" fill-opacity="0.24"/>
+    <circle cx="562" cy="368" r="4.8" fill="#f43f5e" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="573" y="372" text-anchor="start" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Sư đoàn 711 (E31, E38) tiến công</text>
+    <text x="573" y="386" text-anchor="start" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Cắm cờ chiến thắng 15h00 ngày 19/08/1972</text>
+  </g>
+  
+  <g>
+    <circle cx="868" cy="358" r="8" fill="#10b981" fill-opacity="0.24"/>
+    <circle cx="868" cy="358" r="4.8" fill="#10b981" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="857" y="362" text-anchor="end" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Điểm cao 381 Quế Sơn</text>
+    <text x="857" y="376" text-anchor="end" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Chính trị viên Nguyễn Nhân Biểu hy sinh 30/08/1972</text>
+  </g>
+
+
+  <!-- Top Cartographic Title Cartouche -->
+  <rect x="18" y="16" width="630" height="66" rx="8" fill="#0f172a" fill-opacity="0.92" stroke="#475569" stroke-width="1"/>
+  <text x="32" y="37" font-size="11.5" font-weight="600" fill="#fbbf24" font-family="IBM Plex Mono, monospace">BẢN ĐỒ CHIẾN DỊCH SỐ 05 · PHƯỚC SƠN – HIỆP ĐỨC – QUẾ SƠN</text>
+  <text x="32" y="57" font-size="18" font-weight="700" fill="#f8fafc" font-family="IBM Plex Serif, Georgia, serif">Hành lang Tây &amp; Trung du Quảng Nam: Khâm Đức (1968) – Hiệp Đức &amp; Cấm Dơi (1972)</text>
+  <text x="32" y="74" font-size="12" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Sư đoàn 2 &amp; Sư đoàn 711 Quân khu 5 đập vỡ lá chắn phía Tây, mở thông hành lang chiến lược Bắc – Nam</text>
+
+  <!-- Compass Rose & Scale -->
+  <g transform="translate(904, 54)">
+    <circle cx="0" cy="0" r="24" fill="#0f172a" fill-opacity="0.88" stroke="#475569" stroke-width="1"/>
+    <path d="M0 -18 L5 0 L0 -4 L-5 0 Z" fill="#fbbf24"/>
+    <path d="M0 18 L4 0 L0 4 L-4 0 Z" fill="#64748b"/>
+    <text x="0" y="-27" text-anchor="middle" font-size="11" font-weight="700" fill="#f8fafc" font-family="IBM Plex Mono, monospace">BẮC</text>
+  </g>
+
+  <!-- Legend Box -->
+  <rect x="638" y="474" width="304" height="88" rx="8" fill="#0f172a" fill-opacity="0.92" stroke="#475569" stroke-width="1"/>
+  <text x="652" y="492" font-size="11.5" font-weight="700" fill="#fbbf24" font-family="IBM Plex Mono, monospace">CHÚ GIẢI BẢN ĐỒ · 1968 &amp; 1972</text>
+  <rect x="652" y="498" width="14" height="10" rx="2" fill="#f43f5e" /><text x="674" y="507" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Hướng tiến công chủ yếu của Sư đoàn 2 &amp; Sư đoàn 711</text>
+    <rect x="652" y="518" width="14" height="10" rx="2" fill="#f59e0b" /><text x="674" y="527" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Hỏa lực pháo binh &amp; Khu chiến nghi binh kéo giãn địch</text>
+    <rect x="652" y="538" width="14" height="10" rx="2" fill="#10b981" /><text x="674" y="547" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Trận địa phòng không Núi Hoắc &amp; Điểm cao 381 Quế Sơn</text>
+
+  <rect x="1" y="1" width="958" height="598" rx="10" fill="none" stroke="#475569" stroke-width="1.5"/>
+</svg>

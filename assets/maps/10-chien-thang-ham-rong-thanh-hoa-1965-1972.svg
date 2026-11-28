@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="Sơ đồ Trận địa Phòng không Cầu Hàm Rồng – Nam Ngạn – Đê Sông Mã (1965–1972)">
+  <title>Sơ đồ Trận địa Phòng không Cầu Hàm Rồng – Nam Ngạn – Đê Sông Mã (1965–1972)</title>
+  <desc>Biểu tượng ý chí &#x27;Quyết thắng&#x27; bảo vệ mạch máu giao thông Bắc – Nam tại Thanh Hóa</desc>
+  <defs>
+    <linearGradient id="seaGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b192c"/>
+      <stop offset="100%" stop-color="#091322"/>
+    </linearGradient>
+    <linearGradient id="landGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17202b"/>
+      <stop offset="100%" stop-color="#111822"/>
+    </linearGradient>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f43f5e"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <pattern id="gridPat" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="600" rx="10" fill="url(#seaGrad)"/>
+  <rect x="0" y="0" width="960" height="600" rx="10" fill="url(#gridPat)"/>
+
+  
+  <rect x="0" y="0" width="960" height="600" rx="10" fill="url(#landGrad)"/>
+  <rect x="0" y="0" width="960" height="600" rx="10" fill="url(#gridPat)"/>
+  <!-- Song Ma meandering curve -->
+  <path d="M 45,355 Q 245,335 425,285 Q 585,242 755,295 Q 865,330 945,345" fill="none" stroke="#38bdf8" stroke-width="26" stroke-linecap="round" opacity="0.32"/>
+  <path d="M 45,355 Q 245,335 425,285 Q 585,242 755,295 Q 865,330 945,345" fill="none" stroke="#38bdf8" stroke-width="5" opacity="0.88"/>
+  <text x="165" y="322" font-size="13" font-style="italic" fill="#7dd3fc" font-family="IBM Plex Serif, serif">Dòng Sông Mã anh hùng</text>
+  <!-- Rail & Highway 1A crossing Ham Rong Bridge -->
+  <path d="M 485,85 L 472,268 L 458,485" fill="none" stroke="#fbbf24" stroke-width="4" stroke-dasharray="8,4"/>
+  <rect x="454" y="252" width="36" height="34" rx="4" fill="#f43f5e" fill-opacity="0.32" stroke="#fef08a" stroke-width="2"/>
+  <!-- Hills Ngoc & Rong & C4 -->
+  <ellipse cx="412" cy="312" rx="48" ry="24" fill="#334155" stroke="#94a3b8" stroke-dasharray="4,3"/>
+  <ellipse cx="525" cy="228" rx="46" ry="22" fill="#334155" stroke="#94a3b8" stroke-dasharray="4,3"/>
+  
+  <g>
+    <circle cx="472" cy="268" r="8" fill="#f43f5e" fill-opacity="0.24"/>
+    <circle cx="472" cy="268" r="4.8" fill="#f43f5e" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="483" y="272" text-anchor="start" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Cầu Hàm Rồng (Thanh Hóa)</text>
+    <text x="483" y="286" text-anchor="start" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Bắn rơi 47 máy bay Mỹ trong 2 ngày 03–04/04/1965 (Tổng cộng 117 chiếc)</text>
+  </g>
+  
+  <g>
+    <circle cx="405" cy="315" r="8" fill="#f59e0b" fill-opacity="0.24"/>
+    <circle cx="405" cy="315" r="4.8" fill="#f59e0b" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="394" y="319" text-anchor="end" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Đồi C4 – Núi Ngọc (Bờ Nam)</text>
+    <text x="394" y="333" text-anchor="end" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Trận địa pháo cao xạ bảo vệ cầu suốt 7 năm</text>
+  </g>
+  
+  <g>
+    <circle cx="528" cy="218" r="8" fill="#fbbf24" fill-opacity="0.24"/>
+    <circle cx="528" cy="218" r="4.8" fill="#fbbf24" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="539" y="222" text-anchor="start" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Núi Rồng – Tả ngạn Sông Mã</text>
+    <text x="539" y="236" text-anchor="start" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Lưới lửa phòng không ba thứ quân</text>
+  </g>
+  
+  <g>
+    <circle cx="585" cy="312" r="8" fill="#10b981" fill-opacity="0.24"/>
+    <circle cx="585" cy="312" r="4.8" fill="#10b981" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="596" y="316" text-anchor="start" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Làng Nam Ngạn – Yên Vực</text>
+    <text x="596" y="330" text-anchor="start" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Dân quân tải đạn &amp; Phân đội Hải quân sông Mã</text>
+  </g>
+  
+  <g>
+    <circle cx="695" cy="345" r="8" fill="#f43f5e" fill-opacity="0.24"/>
+    <circle cx="695" cy="345" r="4.8" fill="#f43f5e" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="706" y="349" text-anchor="start" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Công trường Đê Sông Mã (14/06/1972)</text>
+    <text x="706" y="363" text-anchor="start" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">64 giáo viên, học sinh &amp; dân công hy sinh dưới bom B-52/phản lực Mỹ</text>
+  </g>
+
+
+  <!-- Top Cartographic Title Cartouche -->
+  <rect x="18" y="16" width="630" height="66" rx="8" fill="#0f172a" fill-opacity="0.92" stroke="#475569" stroke-width="1"/>
+  <text x="32" y="37" font-size="11.5" font-weight="600" fill="#fbbf24" font-family="IBM Plex Mono, monospace">BẢN ĐỒ CHIẾN THUẬT SỐ 10 · HÀM RỒNG – SÔNG MÃ (THANH HÓA)</text>
+  <text x="32" y="57" font-size="18" font-weight="700" fill="#f8fafc" font-family="IBM Plex Serif, Georgia, serif">Sơ đồ Trận địa Phòng không Cầu Hàm Rồng – Nam Ngạn – Đê Sông Mã (1965–1972)</text>
+  <text x="32" y="74" font-size="12" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Biểu tượng ý chí &#x27;Quyết thắng&#x27; bảo vệ mạch máu giao thông Bắc – Nam tại Thanh Hóa</text>
+
+  <!-- Compass Rose & Scale -->
+  <g transform="translate(904, 54)">
+    <circle cx="0" cy="0" r="24" fill="#0f172a" fill-opacity="0.88" stroke="#475569" stroke-width="1"/>
+    <path d="M0 -18 L5 0 L0 -4 L-5 0 Z" fill="#fbbf24"/>
+    <path d="M0 18 L4 0 L0 4 L-4 0 Z" fill="#64748b"/>
+    <text x="0" y="-27" text-anchor="middle" font-size="11" font-weight="700" fill="#f8fafc" font-family="IBM Plex Mono, monospace">BẮC</text>
+  </g>
+
+  <!-- Legend Box -->
+  <rect x="638" y="474" width="304" height="108" rx="8" fill="#0f172a" fill-opacity="0.92" stroke="#475569" stroke-width="1"/>
+  <text x="652" y="492" font-size="11.5" font-weight="700" fill="#fbbf24" font-family="IBM Plex Mono, monospace">CHÚ GIẢI BẢN ĐỒ · 03/04/1965 – 1972</text>
+  <rect x="652" y="498" width="14" height="10" rx="2" fill="#f43f5e" /><text x="674" y="507" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Trọng điểm Cầu Hàm Rồng &amp; Đê Sông Mã (14/06/1972)</text>
+    <rect x="652" y="518" width="14" height="10" rx="2" fill="#f59e0b" /><text x="674" y="527" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Cụm cao điểm phòng không Đồi C4, Núi Ngọc, Núi Rồng</text>
+    <rect x="652" y="538" width="14" height="10" rx="2" fill="#10b981" /><text x="674" y="547" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Trận địa dân quân Nam Ngạn &amp; Hải quân tuần tiễu</text>
+    <rect x="652" y="558" width="14" height="10" rx="2" fill="#38bdf8" /><text x="674" y="567" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Sông Mã &amp; Tuyến đường sắt – Quốc lộ 1A xuyên Việt</text>
+
+  <rect x="1" y="1" width="958" height="598" rx="10" fill="none" stroke="#475569" stroke-width="1.5"/>
+</svg>

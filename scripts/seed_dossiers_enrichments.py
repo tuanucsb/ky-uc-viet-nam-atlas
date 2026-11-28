@@ -14,7 +14,7 @@ MARTYR_UNIT_CODE_MAP: dict[str, str] = {
     "ls-tru-van-tho-1963": "Q761 / Q762 / Q763 (F9)",
     "ls-bui-van-ne-loc-ninh-1972": "Q761 / Q762 / Q763 (F9)",
     "ls-tran-xuan-lai-binh-long-1972": "Q761 / Q762 / Q763 (F9)",
-    "ls-doan-hoang-minh-thong-tin": "Q761 / Q762 / Q763 (F9)",
+    "ls-hoang-minh-dao-1969": "Q761 / Q762 / Q763 (F9)",
     "ls-tap-the-f9-dong-rum-tay-ninh": "Q761 / Q762 / Q763 (F9)",
     "ls-ngo-minh-tri": "Q761 / Q762 / Q763 (F9)",
     "ls-doan-duc-thai-1974": "F7 (E141, E209) / C217 Đường 20 / Đoàn 10 Rừng Sác",
@@ -27,7 +27,7 @@ MARTYR_UNIT_CODE_MAP: dict[str, str] = {
     "ls-nguyen-van-troi-1964": "F100 / Biệt động Sài Gòn",
     "ls-tran-van-dang-1965": "F100 / Biệt động Sài Gòn",
     "ls-le-thi-rieng-1968": "F100 / Biệt động Sài Gòn",
-    "ls-ngo-van-ngot-sua-quan-my": "F100 / Biệt động Sài Gòn",
+    "ls-bui-van-rang-ut-nho-1968": "F100 / Biệt động Sài Gòn",
     "ls-to-hoai-thanh-dinh-doc-lap": "F100 / Biệt động Sài Gòn",
     # Khu 8 / Ấp Bắc / Long An
     "ls-duong-binh-giang": "D512 / D261 Khu 8",
@@ -394,10 +394,16 @@ MARTYR_DOSSIER_ENRICHMENTS: dict[str, dict] = {
         "sacrificeLocation": "Đầu đường Nguyễn Du – cổng sau Dinh Độc Lập, Sài Gòn (Mùng 2 Tết Mậu Thân 1968)",
         "commemorationNotes": "Bia tưởng niệm Chiến sĩ Biệt động Đội 5 đánh Dinh Độc Lập đặt tại số 108 Nguyễn Du, Quận 1, TP. Hồ Chí Minh.",
     },
-    "ls-ngo-van-ngot-sua-quan-my": {
-        "aliasName": "Bí danh: Ba Đen",
+    "ls-bui-van-rang-ut-nho-1968": {
+        "aliasName": "Bí danh: Út Nhỏ",
+        "enlistmentPeriod": "Chiến đấu trong lực lượng Biệt động Sài Gòn – Gia Định giai đoạn chống Mỹ (trước Xuân Mậu Thân 1968)",
         "sacrificeLocation": "Tòa Đại sứ Mỹ (số 4 đại lộ Thống Nhất, nay là đường Lê Duẩn, Quận 1, TP.HCM)",
-        "commemorationNotes": "Bia tưởng niệm Đội 11 Biệt động Sài Gòn đặt trước khuôn viên Tổng Lãnh sự quán Hoa Kỳ (đường Lê Duẩn, TP.HCM).",
+        "commemorationNotes": "Bia tưởng niệm Đội 11 Biệt động Sài Gòn đặt trước khuôn viên Tổng Lãnh sự quán Hoa Kỳ (đường Lê Duẩn, Quận 1, TP.HCM); được Chính phủ công nhận Liệt sĩ và trao Bằng Tổ quốc ghi công tháng 01/2026.",
+        "portraitUrl": "assets/martyrs/toa-dai-su-my-sai-gon-tet-1968.jpg",
+        "portraitWidth": 1440,
+        "portraitHeight": 1144,
+        "portraitCaption": "Hiện trường Tòa Đại sứ Mỹ tại đại lộ Thống Nhất (Sài Gòn) sáng 31/01/1968 trong trận tiến công quả cảm của Đội trưởng Út Nhỏ (Bùi Văn Ráng) và Đội 11 Biệt động.",
+        "portraitCredit": "Tư liệu lưu trữ Quân đội Hoa Kỳ (Public Domain)",
     },
     "ls-nguyen-thi-ne-cu-chi": {
         "aliasName": "Thường gọi: Bảy Nê",

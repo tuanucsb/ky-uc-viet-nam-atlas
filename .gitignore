@@ -18,5 +18,7 @@ npm-debug.log*
 .env
 .env.*
 
-# Documents kept out of the public repo
+# Documents and exports kept out of the public repo
 *.pdf
+exports/
+.cache/

@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="Sơ đồ Tác chiến Nội đô Biệt động Sài Gòn – Gia Định &amp; Phong trào Đô thị (1963–1975)">
+  <title>Sơ đồ Tác chiến Nội đô Biệt động Sài Gòn – Gia Định &amp; Phong trào Đô thị (1963–1975)</title>
+  <desc>5 Mục tiêu chiến lược Tết Mậu Thân 1968 (Đoàn F100) và các địa danh lịch sử nội thành</desc>
+  <defs>
+    <linearGradient id="seaGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b192c"/>
+      <stop offset="100%" stop-color="#091322"/>
+    </linearGradient>
+    <linearGradient id="landGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17202b"/>
+      <stop offset="100%" stop-color="#111822"/>
+    </linearGradient>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f43f5e"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <pattern id="gridPat" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="600" rx="10" fill="url(#seaGrad)"/>
+  <rect x="0" y="0" width="960" height="600" rx="10" fill="url(#gridPat)"/>
+
+  
+  <rect x="0" y="0" width="960" height="600" rx="10" fill="url(#landGrad)"/>
+  <rect x="0" y="0" width="960" height="600" rx="10" fill="url(#gridPat)"/>
+  <!-- Saigon River & Ben Nghe / Tau Hu Canal -->
+  <path d="M 645,45 Q 695,165 665,275 Q 635,385 715,495 L 745,585" fill="none" stroke="#38bdf8" stroke-width="14" stroke-linecap="round" opacity="0.42"/>
+  <path d="M 645,45 Q 695,165 665,275 Q 635,385 715,495 L 745,585" fill="none" stroke="#38bdf8" stroke-width="3.5" opacity="0.88"/>
+  <path d="M 145,435 Q 395,418 655,365" fill="none" stroke="#38bdf8" stroke-width="3" opacity="0.82"/>
+  <text x="705" y="245" font-size="13" font-style="italic" fill="#7dd3fc" font-family="IBM Plex Serif, serif">Sông Sài Gòn</text>
+  <!-- Urban arterial grid -->
+  <path d="M 245,145 L 485,295 L 652,362" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="4,4" opacity="0.55"/>
+  <path d="M 195,395 L 495,315 L 595,248" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="4,4" opacity="0.55"/>
+  
+  <g>
+    <circle cx="365" cy="138" r="8" fill="#f43f5e" fill-opacity="0.24"/>
+    <circle cx="365" cy="138" r="4.8" fill="#f43f5e" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="376" y="142" text-anchor="start" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Bộ Tổng Tham mưu &amp; Sân bay Tân Sơn Nhất</text>
+    <text x="376" y="156" text-anchor="start" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Mũi tiến công Cụm Biệt động J9 &amp; Phân khu 1 (Tết Mậu Thân)</text>
+  </g>
+  
+  <g>
+    <circle cx="385" cy="212" r="8" fill="#fbbf24" fill-opacity="0.24"/>
+    <circle cx="385" cy="212" r="4.8" fill="#fbbf24" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="374" y="216" text-anchor="end" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Cầu Công Lý (nay là Cầu Nguyễn Văn Trỗi)</text>
+    <text x="374" y="230" text-anchor="end" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Chiến công đặt mìn ngày 09/05/1964 của Anh hùng Nguyễn Văn Trỗi</text>
+  </g>
+  
+  <g>
+    <circle cx="492" cy="292" r="8" fill="#f43f5e" fill-opacity="0.24"/>
+    <circle cx="492" cy="292" r="4.8" fill="#f43f5e" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="481" y="296" text-anchor="end" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Dinh Độc Lập (Đội 5 Biệt động &amp; Xe tăng 390/843)</text>
+    <text x="481" y="310" text-anchor="end" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Tô Hoài Thanh hy sinh Tết Mậu Thân 1968 · Toàn thắng 30/04/1975</text>
+  </g>
+  
+  <g>
+    <circle cx="558" cy="268" r="8" fill="#f43f5e" fill-opacity="0.24"/>
+    <circle cx="558" cy="268" r="4.8" fill="#f43f5e" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="569" y="272" text-anchor="start" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Tòa Đại sứ Mỹ &amp; Đài Phát thanh Sài Gòn</text>
+    <text x="569" y="286" text-anchor="start" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Đội 11 &amp; Đội 4 Biệt động cảm tử đánh chiếm đêm 30 rạng 31/01/1968</text>
+  </g>
+  
+  <g>
+    <circle cx="662" cy="318" r="8" fill="#f59e0b" fill-opacity="0.24"/>
+    <circle cx="662" cy="318" r="4.8" fill="#f59e0b" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="673" y="322" text-anchor="start" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Bộ Tư lệnh Hải quân &amp; Cảng Sài Gòn</text>
+    <text x="673" y="336" text-anchor="start" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Đội 3 Biệt động thành đánh sập lô cốt đầu cầu</text>
+  </g>
+  
+  <g>
+    <circle cx="488" cy="362" r="8" fill="#10b981" fill-opacity="0.24"/>
+    <circle cx="488" cy="362" r="4.8" fill="#10b981" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="499" y="366" text-anchor="start" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Bùng binh Chợ Bến Thành</text>
+    <text x="499" y="380" text-anchor="start" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Nữ sinh Quách Thị Trang (15 tuổi) hy sinh ngày 25/08/1963</text>
+  </g>
+  
+  <g>
+    <circle cx="278" cy="412" r="8" fill="#f43f5e" fill-opacity="0.24"/>
+    <circle cx="278" cy="412" r="4.8" fill="#f43f5e" stroke="#f8fafc" stroke-width="1.3"/>
+    <text x="267" y="416" text-anchor="end" font-size="12.5" font-weight="700" fill="#f8fafc" font-family="IBM Plex Sans, system-ui, sans-serif">Quận 5 – Chợ Lớn – Đường Hồng Bàng</text>
+    <text x="267" y="430" text-anchor="end" font-size="11" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">Nơi Lê Thị Riêng, Lê Thị Bạch Cát, Trần Văn Đang chiến đấu &amp; hy sinh</text>
+  </g>
+
+
+  <!-- Top Cartographic Title Cartouche -->
+  <rect x="18" y="16" width="630" height="66" rx="8" fill="#0f172a" fill-opacity="0.92" stroke="#475569" stroke-width="1"/>
+  <text x="32" y="37" font-size="11.5" font-weight="600" fill="#fbbf24" font-family="IBM Plex Mono, monospace">BẢN ĐỒ CHIẾN THUẬT SỐ 13 · ĐẶC KHU SÀI GÒN – GIA ĐỊNH</text>
+  <text x="32" y="57" font-size="18" font-weight="700" fill="#f8fafc" font-family="IBM Plex Serif, Georgia, serif">Sơ đồ Tác chiến Nội đô Biệt động Sài Gòn – Gia Định &amp; Phong trào Đô thị (1963–1975)</text>
+  <text x="32" y="74" font-size="12" fill="#cbd5e1" font-family="IBM Plex Sans, system-ui, sans-serif">5 Mục tiêu chiến lược Tết Mậu Thân 1968 (Đoàn F100) và các địa danh lịch sử nội thành</text>
+
+  <!-- Compass Rose & Scale -->
+  <g transform="translate(904, 54)">
+    <circle cx="0" cy="0" r="24" fill="#0f172a" fill-opacity="0.88" stroke="#475569" stroke-width="1"/>
+    <path d="M0 -18 L5 0 L0 -4 L-5 0 Z" fill="#fbbf24"/>
+    <path d="M0 18 L4 0 L0 4 L-4 0 Z" fill="#64748b"/>
+    <text x="0" y="-27" text-anchor="middle" font-size="11" font-weight="700" fill="#f8fafc" font-family="IBM Plex Mono, monospace">BẮC</text>
+  </g>
+
+  <!-- Legend Box -->
+  <rect x="638" y="474" width="304" height="108" rx="8" fill="#0f172a" fill-opacity="0.92" stroke="#475569" stroke-width="1"/>
+  <text x="652" y="492" font-size="11.5" font-weight="700" fill="#fbbf24" font-family="IBM Plex Mono, monospace">CHÚ GIẢI BẢN ĐỒ · 1963 – 30/04/1975</text>
+  <rect x="652" y="498" width="14" height="10" rx="2" fill="#f43f5e" /><text x="674" y="507" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">5 mục tiêu tiến công chiến lược Tết Mậu Thân 1968</text>
+    <rect x="652" y="518" width="14" height="10" rx="2" fill="#fbbf24" /><text x="674" y="527" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Địa điểm trận đánh Cầu Công Lý &amp; Hầm vũ khí bí mật</text>
+    <rect x="652" y="538" width="14" height="10" rx="2" fill="#10b981" /><text x="674" y="547" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Tâm điểm phong trào học sinh, sinh viên &amp; nhân dân đô thị</text>
+    <rect x="652" y="558" width="14" height="10" rx="2" fill="#38bdf8" /><text x="674" y="567" font-size="12" fill="#e2e8f0" font-family="IBM Plex Sans, system-ui, sans-serif">Sông Sài Gòn &amp; Kênh Bến Nghé – Tàu Hủ</text>
+
+  <rect x="1" y="1" width="958" height="598" rx="10" fill="none" stroke="#475569" stroke-width="1.5"/>
+</svg>
