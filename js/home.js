@@ -320,6 +320,7 @@
                     <div class="home-adn-big-label">${prog.remainingDays > 0 ? "ngày tới mốc 27/07/2027" : "năm Thương binh – Liệt sĩ"}</div>
                   </div>
                 </div>
+                <div class="home-adn-split-caption">Thí điểm Đà Nẵng, đến ${escapeHtml(dn.asOf)}</div>
                 <div class="home-adn-split" aria-hidden="true">
                   <span class="home-adn-seg-dna" style="width: 53.69%;">53,69% ADN</span>
                   <span class="home-adn-seg-hist" style="width: 46.31%;">46,31% Hồ sơ &amp; Ký ức</span>

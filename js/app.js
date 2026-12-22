@@ -4907,8 +4907,8 @@ function renderUnitDecoderList() {
 
       return `
         <div class="py-3.5 px-2 ${isSelected ? "bg-[var(--background)] rounded-md" : ""}">
-          <div class="flex items-start justify-between gap-2">
-            <div>
+          <div class="flex flex-wrap items-start justify-between gap-x-3 gap-y-1">
+            <div class="min-w-0 flex-1 basis-56">
               <button
                 type="button"
                 onclick="selectUnitInGraph(${escapeHtml(JSON.stringify(u.code))})"
@@ -4975,7 +4975,10 @@ function selectUnitInGraph(unitCode) {
 }
 
 // Interactive Unit-to-Battle Network Canvas Graph
-const unitGraphCam = { zoom: 1, panX: 0, panY: 0, dragging: false, lastX: 0, lastY: 0 };
+// auto: the camera fits both columns into the canvas width until the reader pans or zooms.
+const unitGraphCam = { zoom: 1, panX: 0, panY: 0, dragging: false, lastX: 0, lastY: 0, auto: true };
+const UNIT_GRAPH_MIN_X = 55; // unit box left edge (190 - 125) less a margin
+const UNIT_GRAPH_MAX_X = 755; // battle box right edge (610 + 135) plus a margin
 let unitGraphNodes = [];
 let unitGraphEdges = [];
 
@@ -5021,13 +5024,13 @@ function initUnitLineageGraph() {
 }
 
 function zoomUnitGraph(factor) {
+  unitGraphCam.auto = false;
   unitGraphCam.zoom = Math.max(0.65, Math.min(2.2, unitGraphCam.zoom * factor));
   drawUnitLineageCanvas();
 }
 
 function resetUnitGraphCamera() {
-  unitGraphCam.zoom = 1;
-  unitGraphCam.panX = 0;
+  unitGraphCam.auto = true;
   unitGraphCam.panY = 0;
   state.selectedUnitCode = null;
   renderUnitDecoderList();
@@ -5050,6 +5053,13 @@ function drawUnitLineageCanvas() {
   const pal = getCanvasPalette();
   ctx.fillStyle = pal.seaBgTop;
   ctx.fillRect(0, 0, rect.width, rect.height);
+
+  if (unitGraphCam.auto) {
+    // Fit the unit and battle columns to the canvas width; below 0.65 the 13px labels get too small, so narrow screens pan instead.
+    const span = UNIT_GRAPH_MAX_X - UNIT_GRAPH_MIN_X;
+    unitGraphCam.zoom = Math.max(0.65, Math.min(1, rect.width / span));
+    unitGraphCam.panX = Math.max(0, (rect.width - span * unitGraphCam.zoom) / 2) - UNIT_GRAPH_MIN_X * unitGraphCam.zoom;
+  }
 
   ctx.translate(unitGraphCam.panX, unitGraphCam.panY);
   ctx.scale(unitGraphCam.zoom, unitGraphCam.zoom);
@@ -6846,6 +6856,7 @@ function bindUnitLineageCanvasInteractions() {
     const dx = e.clientX - unitGraphCam.lastX;
     const dy = e.clientY - unitGraphCam.lastY;
     if (Math.abs(dx) > 3 || Math.abs(dy) > 3) unitGraphCam.moved = true;
+    if (unitGraphCam.moved) unitGraphCam.auto = false;
     unitGraphCam.panX += dx;
     unitGraphCam.panY += dy;
     unitGraphCam.lastX = e.clientX;
