@@ -486,7 +486,7 @@ class AtlasRequestHandler(SimpleHTTPRequestHandler):
 
 def main() -> None:
     port = int(sys.argv[1]) if len(sys.argv) > 1 else int(os.environ.get("PORT", "8090"))
-    server = ThreadingHTTPServer(("", port), AtlasRequestHandler)
+    server = ThreadingHTTPServer(("127.0.0.1", port), AtlasRequestHandler)
     print(f"Ký Ức Việt Nam Atlas SQLite + Web Server listening on http://localhost:{port}")
     try:
         server.serve_forever()
